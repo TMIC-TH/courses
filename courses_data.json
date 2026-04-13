@@ -1,0 +1,3746 @@
+{
+  "groups": [
+    {
+      "group": "Automation Technology Courses",
+      "categories": [
+        {
+          "id": 1,
+          "name": "AI Technology",
+          "count": 20,
+          "courses": [
+            {
+              "code": "AI-01",
+              "name_th": "เทคนิคการใช้ AI ในระบบ ISO 9001, ISO14001 เพื่อเพิ่มประสิทธิภาพการทำงาน 1000 เท่า",
+              "name_en": "Techniques using AI in ISO 9001, ISO14001, IATF16949 systems to increase work efficiency 1000 times.",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            },
+            {
+              "code": "AI-02",
+              "name_th": "เทคนิคการตอบ CAR ด้วย AI",
+              "name_en": "AI-Powered CAR (Corrective Action Request) Response Techniques",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            },
+            {
+              "code": "AI-03",
+              "name_th": "การแก้ไขปัญหาด้านคุณภาพอย่างเป็นระบบด้วยไพธอน",
+              "name_en": "Problem solving technique with Python",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            },
+            {
+              "code": "AI-04",
+              "name_th": "การวิเคราะห์รากเหตุด้วย ML สำหรับวิศวกรประกันคุณภาพ",
+              "name_en": "Root cause Analysis with Machine Learning for Senior Quality Engineer",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            },
+            {
+              "code": "AI-05",
+              "name_th": "10 เครื่องมือ AI สำหรับการแก้ไขปัญหาคุณภาพงานในโรงงาน",
+              "name_en": "10 AI Tools for Quality Problem Solving in Manufacturing",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            },
+            {
+              "code": "AI-06",
+              "name_th": "การวิเคราะห์หาสาเหตุในกิจกรรม QCC ด้วย Machine Learning",
+              "name_en": "Root Cause Analysis in QCC Activities using Machine Learning",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            },
+            {
+              "code": "AI-07",
+              "name_th": "การเขียนโปรแกรมตรวจจับความผิดปกติของ SPC ในงาน QA",
+              "name_en": "Programming SPC Anomaly Detection for QA",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            },
+            {
+              "code": "AI-08",
+              "name_th": "การแก้ไขปัญหาด้วยวิธีการทางสถิติผ่าน Deep Learning",
+              "name_en": "Statistical Problem Solving via Deep Learning",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            },
+            {
+              "code": "AI-09",
+              "name_th": "การใช้ IIoTs เพื่องาน Preventive Maintenance",
+              "name_en": "Using IIoT for Preventive Maintenance",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            },
+            {
+              "code": "AI-10",
+              "name_th": "Predictive Maintenance by Machine Learning",
+              "name_en": "Predictive Maintenance by Machine Learning",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            },
+            {
+              "code": "AI-11",
+              "name_th": "การใช้ IIoTs เพื่อตรวจสอบและวิเคราะห์การทำงานของเครื่องจักร",
+              "name_en": "Using IIoT to Monitor and Analyze Machine Performance",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            },
+            {
+              "code": "AI-12",
+              "name_th": "IoT for Smart Factory",
+              "name_en": "IoT for Smart Factory",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            },
+            {
+              "code": "AI-13",
+              "name_th": "การสร้างสายการผลิตที่ของเสียเป็นศูนย์",
+              "name_en": "Zero Defect",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            },
+            {
+              "code": "AI-14",
+              "name_th": "กำหนดมาตรฐานความเป็นเลิศการผลิตใหม่ ให้ Zero Defect ด้วยพลัง Machine Learning",
+              "name_en": "Redefining Manufacturing Excellence: Zero Defect with Machine Learning",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            },
+            {
+              "code": "AI-15",
+              "name_th": "Basic Chat GPT for new user",
+              "name_en": "Basic ChatGPT for New Users",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            },
+            {
+              "code": "AI-16",
+              "name_th": "เพิ่มผลผลิตและลดต้นทุนด้วยเทคโนโลยี AI และ Iot",
+              "name_en": "Next-Gen Smart Factory Mastery with AI and IoT",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            },
+            {
+              "code": "AI-17",
+              "name_th": "เพิ่มประสิทธิภาพงานการผลิตสำหรับวิศวกร ในโรงงานอัจฉริยะด้วยแชท GPT",
+              "name_en": "Boosting Production Efficiency for Engineers in Smart Factories with ChatGPT",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            },
+            {
+              "code": "AI-18",
+              "name_th": "AI for Production Strategist พลิกเกมกลยุทธ์การผลิตด้วย AI ระดับโลก",
+              "name_en": "AI for Production Strategist: Transforming Manufacturing Strategy with AI",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            },
+            {
+              "code": "AI-19",
+              "name_th": "(สงวนไว้สำหรับหลักสูตรในอนาคต)",
+              "name_en": "(Reserved for Future Course)",
+              "days": null,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            },
+            {
+              "code": "AI-20",
+              "name_th": "(สงวนไว้สำหรับหลักสูตรในอนาคต)",
+              "name_en": "(Reserved for Future Course)",
+              "days": null,
+              "target_audience": "",
+              "keywords": "AI, Machine Learning, IoT, Smart Factory",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "AI + ISO/IATF",
+          "count": 17,
+          "courses": [
+            {
+              "code": "AIMS-01",
+              "name_th": "กลยุทธ์การสร้างแผนธุรกิจด้วย AI",
+              "name_en": "Strategies for creating a business plan with AI",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001, IATF 16949, ISO 14001, FMEA, Audit",
+              "status": "Active"
+            },
+            {
+              "code": "AIMS-02",
+              "name_th": "การสร้าง Turtle Diagram และระบุความเสี่ยงของกระบวนการด้วย AI",
+              "name_en": "Creating Turtle Diagrams and Identifying Process Risks with AI",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001, IATF 16949, ISO 14001, FMEA, Audit",
+              "status": "Active"
+            },
+            {
+              "code": "AIMS-03",
+              "name_th": "การระบุและประเมินปัญหาสิ่งแวดล้อมด้วย AI",
+              "name_en": "Identifying environmental Aspects with AI",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001, IATF 16949, ISO 14001, FMEA, Audit",
+              "status": "Active"
+            },
+            {
+              "code": "AIMS-04",
+              "name_th": "การประยุกต์ใช้ FMEA เพื่อป้องกันสินค้าบกพร่องด้วย AI",
+              "name_en": "FMEA(AIAG & VDA",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001, IATF 16949, ISO 14001, FMEA, Audit",
+              "status": "Active"
+            },
+            {
+              "code": "AIMS-05",
+              "name_th": "การใช้ AI ช่วยเขียนรายงานการตรวจติดตาม",
+              "name_en": "Techniques for using AI to write audit reports",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001, IATF 16949, ISO 14001, FMEA, Audit",
+              "status": "Active"
+            },
+            {
+              "code": "AIMS-06",
+              "name_th": "การใช้ AI ช่วยวิเคราะห์ปัญหาด้วยเทคนิค Why Why",
+              "name_en": "Using AI to analyze problems with the Why Why technique",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001, IATF 16949, ISO 14001, FMEA, Audit",
+              "status": "Active"
+            },
+            {
+              "code": "AIMS-07",
+              "name_th": "การใช้ AI สร้างรายการตรวจติดตาม",
+              "name_en": "Audit Checklist",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001, IATF 16949, ISO 14001, FMEA, Audit",
+              "status": "Active"
+            },
+            {
+              "code": "AIMS-08",
+              "name_th": "เทคนิคการใช้ AI ในระบบ ISO / IATF 16949 เพื่อเพิ่มประสิทธิภาพการทำงาน 1000 เท่า",
+              "name_en": "Techniques for using AI in ISO&IATF 16949 to increase work efficiency 1000 times.",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001, IATF 16949, ISO 14001, FMEA, Audit",
+              "status": "Active"
+            },
+            {
+              "code": "AIMS-09",
+              "name_th": "การใช้ AI ระบุรากเหตุของปัญหาใน 8D ด้วยเทคนิค Why Why",
+              "name_en": "Why-Why Technique and AI in 8D Problem Solving",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001, IATF 16949, ISO 14001, FMEA, Audit",
+              "status": "Active"
+            },
+            {
+              "code": "AIMS-10",
+              "name_th": "เทคนิคการใช้ AI ในระบบ IATF 16949 เพื่อเพิ่มประสิทธิภาพการทำงาน 1000 เท่า",
+              "name_en": "Techniques for using AI in ISO to increase work efficiency 1000 times.",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001, IATF 16949, ISO 14001, FMEA, Audit",
+              "status": "Active"
+            },
+            {
+              "code": "AIMS-11",
+              "name_th": "ยกระดับ MSA ตามคู่มือ AIAG ด้วย AI และ Machine Learning",
+              "name_en": "Elevating AIAG MSA with AI and Machine Learning",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001, IATF 16949, ISO 14001, FMEA, Audit",
+              "status": "Active"
+            },
+            {
+              "code": "AIMS-12",
+              "name_th": "การวางแผนคุณภาพผลิตภัณฑ์ APQP ด้วยเทคโนโลยี AI, IoT",
+              "name_en": "Advanced Product Quality Planning: APQP (3rd edition",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001, IATF 16949, ISO 14001, FMEA, Audit",
+              "status": "Active"
+            },
+            {
+              "code": "AIMS-13",
+              "name_th": "ISO 9001: 2026 New Version เตรียมความพร้อมองค์กรสู่อนาคตด้วย เทคโนโลยี AI, ML, Chatbot",
+              "name_en": "ISO 9001:2026 New Version: Preparing Your Organization with AI, ML and Chatbot",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001, IATF 16949, ISO 14001, FMEA, Audit",
+              "status": "Active"
+            },
+            {
+              "code": "AIMS-14",
+              "name_th": "การออกแบบ Error Proofing สมองกลฝังตัวในระบบ IATF 16949",
+              "name_en": "Designing Embedded Error Proofing Systems for IATF 16949",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001, IATF 16949, ISO 14001, FMEA, Audit",
+              "status": "Active"
+            },
+            {
+              "code": "AIMS-15",
+              "name_th": "เร่งสปีด PDCA เต็มประสิทธิภาพ ลดต้นทุน เพิ่มคุณภาพ ด้วยเทคโนโลยี AI-ML",
+              "name_en": "Accelerating PDCA at Full Efficiency: Cost Reduction and Quality Improvement with AI-ML",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001, IATF 16949, ISO 14001, FMEA, Audit",
+              "status": "Active"
+            },
+            {
+              "code": "AIMS-16",
+              "name_th": "IATF 16949:2016 Lead Auditor for 1st & 2nd Party Audits",
+              "name_en": "Integrating AI & Automation",
+              "days": 5.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001, IATF 16949, ISO 14001, FMEA, Audit",
+              "status": "Active"
+            },
+            {
+              "code": "AIMS-17",
+              "name_th": "(สงวนไว้สำหรับหลักสูตรในอนาคต)",
+              "name_en": "(Reserved for Future Course)",
+              "days": null,
+              "target_audience": "",
+              "keywords": "",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "name": "AI for HR",
+          "count": 3,
+          "courses": [
+            {
+              "code": "AI-HR-01",
+              "name_th": "การใช้ AI เพื่อเพิ่มประสิทธิภาพในการสรรหาและพัฒนาบุคลากร",
+              "name_en": "AI for Efficient Recruitment and Workforce Development",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, HR, Recruitment, Performance, Workforce Planning",
+              "status": "Active"
+            },
+            {
+              "code": "AI-HR-02",
+              "name_th": "การประเมินผลการทำงาน และสร้างความสัมพันธ์ที่ยั่งยืนด้วย AI",
+              "name_en": "AI for Performance Evaluation and Employee Engagement",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, HR, Recruitment, Performance, Workforce Planning",
+              "status": "Active"
+            },
+            {
+              "code": "AI-HR-03",
+              "name_th": "การใช้ AI เพื่อการวางแผนและจัดการผลตอบแทนงาน HR",
+              "name_en": "AI for Strategic Workforce Planning and Compensation Management",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, HR, Recruitment, Performance, Workforce Planning",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "AI for QMS 2026",
+          "count": 6,
+          "courses": [
+            {
+              "code": "AI-QMS-01",
+              "name_th": "Digital Transformation - Part 1 : พื้นฐานการเปลี่ยนผ่านดิจิทัลในบริบท ISO 9001: 2026",
+              "name_en": "Digital Transformation Part 1: Foundations of Digital Transition in ISO 9001:2026 Context",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001:2026, Digital Transformation, IoT, Big Data",
+              "status": "Active"
+            },
+            {
+              "code": "AI-QMS-02",
+              "name_th": "Digital Transformation - Part 2 : การใช้ AI เสริมสร้างการจัดการคุณภาพ ISO",
+              "name_en": "Digital Transformation Part 2: Using AI to Enhance ISO Quality Management",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001:2026, Digital Transformation, IoT, Big Data",
+              "status": "Active"
+            },
+            {
+              "code": "AI-QMS-03",
+              "name_th": "Digital Transformation - Part 3 : IoT เพื่อการสร้างโรงงานอัจฉริยะ",
+              "name_en": "Digital Transformation Part 3: IoT for Smart Factory Implementation",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001:2026, Digital Transformation, IoT, Big Data",
+              "status": "Active"
+            },
+            {
+              "code": "AI-QMS-04",
+              "name_th": "Digital Transformation - Part 4 : การวิเคราะห์ Big Data เพื่อการตัดสินใจ",
+              "name_en": "Digital Transformation Part 4: Big Data Analytics for Decision Making",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001:2026, Digital Transformation, IoT, Big Data",
+              "status": "Active"
+            },
+            {
+              "code": "AI-QMS-05",
+              "name_th": "Digital Transformation - Part 5 : แผนที่นำทางสู่ความสำเร็จของ ISO 9001:2026",
+              "name_en": "Digital Transformation Part 5: Roadmap to ISO 9001:2026 Success",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001:2026, Digital Transformation, IoT, Big Data",
+              "status": "Active"
+            },
+            {
+              "code": "AI-QMS-06",
+              "name_th": "Digital Transformation - Part 6 : แนวโน้มเทคโนโลยีอนาคต เช่น ML, AI Chatbot",
+              "name_en": "Digital Transformation Part 6: Future Technology Trends – ML and AI Chatbot",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "AI, ISO 9001:2026, Digital Transformation, IoT, Big Data",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "5G Foundation",
+          "count": 8,
+          "courses": [
+            {
+              "code": "5GB-01",
+              "name_th": "เทคนิค Zero Defect  ด้วยระบบปัญญาประดิษฐ์",
+              "name_en": "Zero Defect Technique with Artificial Intelligence",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Microcontroller, IoT, Embedded, Automation",
+              "status": "Active"
+            },
+            {
+              "code": "5GB-02",
+              "name_th": "การวิเคราะห์ระบบเพื่อพัฒนาสายการผลิตเข้าสู่ Lean Automation ด้วย IIoT",
+              "name_en": "Systems analyst for develop production lines to Lean Automation with Industrial Internet of Things, IIoT",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Microcontroller, IoT, Embedded, Automation",
+              "status": "Active"
+            },
+            {
+              "code": "5GB-03",
+              "name_th": "การเขียนโปรแกรมกับการออกแบบระบบสมองกลฝังตัวและการใช้หุ่นยนต์ในระบบอัตโนมัติสำหรับโรงงานชิ้นส่วนยานยนต์",
+              "name_en": "Embedded System Programming and Design Robots for automotive factory automation",
+              "days": 5.0,
+              "target_audience": "",
+              "keywords": "Microcontroller, IoT, Embedded, Automation",
+              "status": "Active"
+            },
+            {
+              "code": "5GB-04",
+              "name_th": "IoT สำหรับสำนักงานและโรงงานอัจฉริยะ",
+              "name_en": "IoT for Smart Office and Smart Factory",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Microcontroller, IoT, Embedded, Automation",
+              "status": "Active"
+            },
+            {
+              "code": "5GB-05",
+              "name_th": "การควบคุมมอเตอร์ ปรับความเร็วมอเตอร์ เซอร์โวมอเตอร์ Stepper Motor ด้วยไมโครคอนโทรลเลอร์",
+              "name_en": "Motor Speed Control: Servo Motor and Stepper Motor using Microcontroller",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Microcontroller, IoT, Embedded, Automation",
+              "status": "Active"
+            },
+            {
+              "code": "5GB-06",
+              "name_th": "การควบคุมระบบต่างๆ ของเครื่องจักรด้วยไมโครคอนโทรลเลอร์",
+              "name_en": "Controlling Machine Systems Using Microcontrollers",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Microcontroller, IoT, Embedded, Automation",
+              "status": "Active"
+            },
+            {
+              "code": "5GB-07",
+              "name_th": "ควบคุมอุณหภูมิอัจฉริยะด้วย IIoTs: นวัตกรรมการควบคุมภูมิอากาศในอุตสาหกรรม",
+              "name_en": "Smart Temperature Control with IIoT: Industrial Climate Control Innovation",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Microcontroller, IoT, Embedded, Automation",
+              "status": "Active"
+            },
+            {
+              "code": "5GB-08",
+              "name_th": "กลยุทธ์ 2025 พลิกโฉมโรงงาน ลดต้นทุน เพิ่มคุณภาพ",
+              "name_en": "2025 Strategic Excellence Cost Reduction & Quality Enhancement",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Microcontroller, IoT, Embedded, Automation",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "name": "5G Intermediate",
+          "count": 22,
+          "courses": [
+            {
+              "code": "5GI-01",
+              "name_th": "การใช้ไมโครคอนโทรลเลอร์บันทึกค่า OEE อัตโนมัติ บันทึกข้อมูล online เข้า Cloud",
+              "name_en": "Using Microcontrollers for Automatic OEE Recording with Online Cloud Data Logging",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "IoT, Python, Raspberry Pi, MCU, OEE, Predictive Maintenance",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-02",
+              "name_th": "การบำรุงรักษาเชิงพยากรณ์ด้วย AI และ Machine Learning",
+              "name_en": "Preventive and Predictive Maintenance with AI and Machine Learning",
+              "days": 4.0,
+              "target_audience": "",
+              "keywords": "IoT, Python, Raspberry Pi, MCU, OEE, Predictive Maintenance",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-03",
+              "name_th": "การสร้างสมองกลฝังตัวเครื่องจักรด้วย Raspberry Pi Pico เพื่อให้เป็นระบบอัตโนมัติผ่านการสั่งงานระยะไกลด้วย Lora",
+              "name_en": "Building Embedded Machine Systems with Raspberry Pi Pico for Remote Automation via LoRa",
+              "days": 4.0,
+              "target_audience": "",
+              "keywords": "IoT, Python, Raspberry Pi, MCU, OEE, Predictive Maintenance",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-04",
+              "name_th": "การสร้างรถ AGV นำทางด้วยเส้นแม่เหล็กและเส้นสี",
+              "name_en": "Building Magnetic Line and Color Line Guided AGV",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "IoT, Python, Raspberry Pi, MCU, OEE, Predictive Maintenance",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-05",
+              "name_th": "การใช้ไมโครคอนโทรลเลอร์ส่งค่าผลการตรวจสอบชิ้นงานส่งข้อมูล online สร้างแผนภูมิควบคุม x ̅-R Chart อัตโนมัติ Real time พร้อม Data Logger บน Cloud",
+              "name_en": "Microcontroller-Based Inspection Data Transmission and Automatic Real-Time x̄-R Chart with Cloud Data Logger",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IoT, Python, Raspberry Pi, MCU, OEE, Predictive Maintenance",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-06",
+              "name_th": "การใช้ไมโครคอนโทรลเลอร์วัดและเฝ้าติดตามการสั่นสะเทือนของเครื่องจักร สำหรับงานบำรุงรักษาเชิงพยากรณ์\n[Microcontroller Applications in Vibration Monitoring for Predictive Maintenance]",
+              "name_en": "Microcontroller Applications in Vibration Monitoring for Predictive Maintenance",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "IoT, Python, Raspberry Pi, MCU, OEE, Predictive Maintenance",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-07",
+              "name_th": "การเผ้าติดตามผลผลิตเครื่องจักรด้วย IoTs",
+              "name_en": "Machine Production Monitoring with IIoT",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "IoT, Python, Raspberry Pi, MCU, OEE, Predictive Maintenance",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-08",
+              "name_th": "การใช้คอมพิวเตอร์จิ๋ว Raspberry Pi เพื่อการควบคุมเครื่องจักรเบื้องต้น",
+              "name_en": "Using Raspberry Pi for Basic Machine Control",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IoT, Python, Raspberry Pi, MCU, OEE, Predictive Maintenance",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-09",
+              "name_th": "การสร้างและเขียนโปรแกรมควบคุมแขนกลหยิบจับชิ้นงาน",
+              "name_en": "Pick and Paste Robot arm",
+              "days": 5.0,
+              "target_audience": "",
+              "keywords": "IoT, Python, Raspberry Pi, MCU, OEE, Predictive Maintenance",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-09A",
+              "name_th": "การสร้างและเขียนโปรแกรมควบคุมแขนกลหยิบจับชิ้นงาน",
+              "name_en": "Pick and Paste Robot arm",
+              "days": 4.0,
+              "target_audience": "",
+              "keywords": "",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-10",
+              "name_th": "การ coding microcontroller ด้วย Python สำหรับการพัฒนาหุ่นยนต์เพื่อสร้างระบบอัตโนมัติควบคุมผ่าน Computer",
+              "name_en": "Microcontroller Coding with Python for Robot Development and Automated Control",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "IoT, Python, Raspberry Pi, MCU, OEE, Predictive Maintenance",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-11",
+              "name_th": "การควบคุมการผลิตด้วย IoT และการเรียนรู้ของเครื่องในภาคอุตสาหกรรม",
+              "name_en": "Industrial IoT and Machine Learning for Production Control",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "IoT, Python, Raspberry Pi, MCU, OEE, Predictive Maintenance",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-12",
+              "name_th": "การควบคุมและเสริมความเสถียรระบบพลังงานในโรงงานด้วย AI และการวิเคราะห์พลังงานเรียลไทม์",
+              "name_en": "Energy Stability Enhancement and Control in Industrial Systems with AI and Real-Time Energy Analysis",
+              "days": 4.0,
+              "target_audience": "",
+              "keywords": "IoT, Python, Raspberry Pi, MCU, OEE, Predictive Maintenance",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-13",
+              "name_th": "การประยุกต์ใช้ Mobile Application เพื่อเพิ่มประสิทธิภาพงานซ่อมบำรุง",
+              "name_en": "Applying Mobile Applications to Improve Maintenance Efficiency",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "IoT, Python, Raspberry Pi, MCU, OEE, Predictive Maintenance",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-14",
+              "name_th": "IoT-Driven Fire Alarm Monitoring: Advanced Solutions for Industrial Safety",
+              "name_en": "IoT-Driven Fire Alarm Monitoring: Advanced Solutions for Industrial Safety",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "IoT, Python, Raspberry Pi, MCU, OEE, Predictive Maintenance",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-15",
+              "name_th": "การใช้ไมโครคอนโทรลเลอร์นับจำนวนชิ้นงานอัตโนมัติ และส่งรายงานแบบไร้สาย Online ให้ฝ่ายวางแผนผลิตแบบ Real Time",
+              "name_en": "Using Microcontrollers for Automatic Part Counting with Real-Time Wireless Reporting",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IoT, Python, Raspberry Pi, MCU, OEE, Predictive Maintenance",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-16",
+              "name_th": "TMIC Smart Energy Gateway for ISO14064",
+              "name_en": "TMIC Smart Energy Gateway for ISO 14064",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IoT, Python, Raspberry Pi, MCU, OEE, Predictive Maintenance",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-17",
+              "name_th": "เทคโนโลยี Lean Automation (LAT) และซอฟต์แวร์ระบบอัตโนมัติแบบบูรณาการ (CIA)",
+              "name_en": "Lean Automation Technology (LAT) and Computer Integrated Automation (CIA) Software",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-18",
+              "name_th": "การตรวจวัดและติดตามค่า pH และ TDS",
+              "name_en": "pH-TDS monitoring",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-19",
+              "name_th": "การเขียนโปรแกรมไมโครคอนโทรลเลอร์ ควบคุมเครื่องจักรผ่านระบบออนไลน์ด้วย WiFi",
+              "name_en": "Microcontroller Programming for Online Machine Control via WiFi",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-20",
+              "name_th": "การออกแบบสมองกลฝังตัวเพื่อปรับปรุงสมรรถนะเครื่องจักรให้เป็นอัตโนมัติ",
+              "name_en": "Embedded System Design for Automated Machine Performance Improvement",
+              "days": 5.0,
+              "target_audience": "",
+              "keywords": "",
+              "status": "Active"
+            },
+            {
+              "code": "5GI-21",
+              "name_th": "บำรุงรักษาเชิงป้องกันแบบอัตโนมัติด้วยสมองกลฝังตัว",
+              "name_en": "Automated Preventive Maintenance with Embedded Systems",
+              "days": null,
+              "target_audience": "",
+              "keywords": "",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "5G Advanced",
+          "count": 9,
+          "courses": [
+            {
+              "code": "5GH-01",
+              "name_th": "การเขียนโปรแกรมวิเคราะห์ภาพตำหนิชิ้นงาน Go - No Go ทำงานด้วย Machine Vision ผ่านกล้อง USB Camera พร้อมประเมิน GR&R",
+              "name_en": "Checking defects and sorting products with USB Camera",
+              "days": 4.0,
+              "target_audience": "",
+              "keywords": "Machine Vision, Computer Vision, Raspberry Pi, Jetson, YOLO",
+              "status": "Active"
+            },
+            {
+              "code": "5GH-02",
+              "name_th": "การเขียนโปรแกรมวัดขนาดชิ้นงานผ่านกล้อง USB Camera พร้อมประเมิน GR&R",
+              "name_en": "Measuring product dimensions with USB Camera",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "Machine Vision, Computer Vision, Raspberry Pi, Jetson, YOLO",
+              "status": "Active"
+            },
+            {
+              "code": "5GH-03",
+              "name_th": "การเขียนโปรแกรมตรวจจับวัตถุ ตำแหน่ง คน ท่าทาง นิ้วมือ ผ่านกล้อง เพื่อสร้างระบบตรวจสอบการปฏิบัติงานของพนักงานด้วย AI ผ่านกล้องวงจรปิด IP camera",
+              "name_en": "AI-Based Object, Person, Posture and Finger Detection via IP Camera for Employee Monitoring",
+              "days": 4.0,
+              "target_audience": "",
+              "keywords": "Machine Vision, Computer Vision, Raspberry Pi, Jetson, YOLO",
+              "status": "Active"
+            },
+            {
+              "code": "5GH-04",
+              "name_th": "การใช้กล้องโทรศัพท์มือถือ แสกน สินค้า",
+              "name_en": "Smartphone Camera-Based AI Product Shape Recognition for Inventory Inspection (No Barcode)",
+              "days": 4.0,
+              "target_audience": "",
+              "keywords": "Machine Vision, Computer Vision, Raspberry Pi, Jetson, YOLO",
+              "status": "Active"
+            },
+            {
+              "code": "5GH-05",
+              "name_th": "การสร้างรถขนส่งพัสดุ AGV ให้จดจำเส้นทางด้วยการวิเคราะห์ภาพสภาพแวดล้อมอัตโนมัติผ่านกล้อง",
+              "name_en": "Building an AGV Parcel Transport Vehicle with Autonomous Path Recognition via Camera (Tesla-Style Automation)",
+              "days": 8.0,
+              "target_audience": "",
+              "keywords": "Machine Vision, Computer Vision, Raspberry Pi, Jetson, YOLO",
+              "status": "Active"
+            },
+            {
+              "code": "5GH-06",
+              "name_th": "การใช้ Raspberry Pi กับงาน Machine Learning ด้วย Neuron Computer เพื่อการตรวจจับวัตถุ ตำแหน่ง คน ท่าทาง นิ้วมือ ผ่านกล้อง",
+              "name_en": "Using Raspberry Pi with Machine Learning for Object and Person Detection via Camera",
+              "days": 4.0,
+              "target_audience": "",
+              "keywords": "Machine Vision, Computer Vision, Raspberry Pi, Jetson, YOLO",
+              "status": "Active"
+            },
+            {
+              "code": "5GH-07",
+              "name_th": "การใช้ Node Red ควบคุมอุปกรณ์ต่างๆให้เป็นระบบอัตโนมัติ บน Raspberry Pi",
+              "name_en": "Using Node-RED for Automated Device Control on Raspberry Pi",
+              "days": 5.0,
+              "target_audience": "",
+              "keywords": "Machine Vision, Computer Vision, Raspberry Pi, Jetson, YOLO",
+              "status": "Active"
+            },
+            {
+              "code": "5GH-08",
+              "name_th": "การตรวจจับวัตถุ",
+              "name_en": "Object Detection",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Machine Vision, Computer Vision, Raspberry Pi, Jetson, YOLO",
+              "status": "Active"
+            },
+            {
+              "code": "5GH-09",
+              "name_th": "การใช้ NVIDIA Jetson กับงาน Machine Learning เพื่อสร้าง AI ตรวจจับวัตถุ ตำแหน่ง คน ท่าทาง นิ้วมือ ผ่านกล้อง",
+              "name_en": "Using NVIDIA Jetson with Machine Learning for AI-Based Object and Person Detection",
+              "days": 4.0,
+              "target_audience": "",
+              "keywords": "Machine Vision, Computer Vision, Raspberry Pi, Jetson, YOLO",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "name": "5G Professional",
+          "count": 7,
+          "courses": [
+            {
+              "code": "5GP-01",
+              "name_th": "การพัฒนาระบบ Digital Twin เพื่อจำลองและวิเคราะห์กระบวนการผลิตด้วย AI และ Machine Learning สำหรับการปรับปรุงประสิทธิภาพการผลิต",
+              "name_en": "Digital Twin System Development for Manufacturing Process Simulation and Analysis with AI",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "Digital Twin, Smart Factory, AI, Deep Learning, AMR",
+              "status": "Active"
+            },
+            {
+              "code": "5GP-02",
+              "name_th": "การออกแบบและพัฒนาระบบ Smart Factory Platform แบบครบวงจรด้วย Cloud Computing, Edge Computing และ AI Analytics",
+              "name_en": "Smart Factory Platform Design with Cloud Computing, Edge Computing, and AI Analytics",
+              "days": 6.0,
+              "target_audience": "",
+              "keywords": "Digital Twin, Smart Factory, AI, Deep Learning, AMR",
+              "status": "Active"
+            },
+            {
+              "code": "5GP-02B",
+              "name_th": "การพัฒนาระบบ Predictive Maintenance โดยใช้ Machine Learning และ Deep Learning วิเคราะห์ข้อมูลจาก Industrial Sensors",
+              "name_en": "Predictive Maintenance System Development using Machine Learning and Deep Learning with Industrial Sensors",
+              "days": 4.0,
+              "target_audience": "",
+              "keywords": "Digital Twin, Smart Factory, AI, Deep Learning, AMR",
+              "status": "Active"
+            },
+            {
+              "code": "5GP-03",
+              "name_th": "การออกแบบและพัฒนาระบบ Autonomous Mobile Robots",
+              "name_en": "AMR",
+              "days": 5.0,
+              "target_audience": "",
+              "keywords": "Digital Twin, Smart Factory, AI, Deep Learning, AMR",
+              "status": "Active"
+            },
+            {
+              "code": "5GP-03B",
+              "name_th": "การพัฒนาระบบ Quality Control อัตโนมัติด้วย Computer Vision และ Deep Learning สำหรับการตรวจสอบคุณภาพผลิตภัณฑ์แบบ Real-time",
+              "name_en": "Automated Quality Control with Computer Vision and Deep Learning for Real-Time Product Inspection",
+              "days": 4.0,
+              "target_audience": "",
+              "keywords": "Digital Twin, Smart Factory, AI, Deep Learning, AMR",
+              "status": "Active"
+            },
+            {
+              "code": "5GP-04",
+              "name_th": "การพัฒนาระบบ AI Operator และ Autonomous Agent สำหรับการควบคุมและตัดสินใจอัตโนมัติในกระบวนการผลิต",
+              "name_en": "Development of AI Operator and Autonomous Agent Systems for Automated Control and Decision Making in Manufacturing Processes",
+              "days": 4.0,
+              "target_audience": "",
+              "keywords": "Digital Twin, Smart Factory, AI, Deep Learning, AMR",
+              "status": "Active"
+            },
+            {
+              "code": "5GP-05",
+              "name_th": "Python และ AI เพื่อการวิเคราะห์ข้อมูลธุรกิจอุตสาหกรรมยุคใหม่",
+              "name_en": "Industrial Data Analytics & AI with Python",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "Digital Twin, Smart Factory, AI, Deep Learning, AMR",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "name": "5G Executive",
+          "count": 4,
+          "courses": [
+            {
+              "code": "5GE-01",
+              "name_th": "การวางแผนและออกแบบกลยุทธ์การเปลี่ยนผ่านสู่ Industry 5.0 ด้วยการผสมผสานระหว่าง AI, Robotics และทรัพยากรมนุษย์",
+              "name_en": "Planning and Designing Industry 5.0 Transition Strategies Integrating AI, Robotics, and Human Resources",
+              "days": 4.0,
+              "target_audience": "",
+              "keywords": "Industry 5.0, Digital Transformation, Strategy, AI",
+              "status": "Active"
+            },
+            {
+              "code": "5GE-02",
+              "name_th": "การพัฒนาและบริหารจัดการ Enterprise-wide Digital Transformation ด้วย Industrial Metaverse และ Advanced Analytics",
+              "name_en": "Design and Development of an AI-Driven Autonomous Manufacturing Ecosystem with Cognitive Computing",
+              "days": 6.0,
+              "target_audience": "",
+              "keywords": "Industry 5.0, Digital Transformation, Strategy, AI",
+              "status": "Active"
+            },
+            {
+              "code": "5GE-02B",
+              "name_th": "การออกแบบและพัฒนาระบบ Autonomous Manufacturing Ecosystem ที่ขับเคลื่อนด้วย AI และ Cognitive Computing",
+              "name_en": "Design and Development of an AI-Driven Autonomous Manufacturing Ecosystem with Cognitive Computing",
+              "days": 7.0,
+              "target_audience": "",
+              "keywords": "Industry 5.0, Digital Transformation, Strategy, AI",
+              "status": "Active"
+            },
+            {
+              "code": "5GE-03",
+              "name_th": "การพัฒนาระบบ Smart Supply Chain Management ด้วย Blockchain และ AI เพื่อการติดตามและควบคุมแบบ Real-time",
+              "name_en": "Smart Supply Chain Management with Blockchain and AI for Real-Time Tracking and Control",
+              "days": 5.0,
+              "target_audience": "",
+              "keywords": "Industry 5.0, Digital Transformation, Strategy, AI",
+              "status": "Active"
+            }
+          ]
+        }
+      ],
+      "total": 96
+    },
+    {
+      "group": "Management System Courses",
+      "categories": [
+        {
+          "id": 3,
+          "name": "ISO 9001 QMS",
+          "count": 16,
+          "courses": [
+            {
+              "code": "QMS-01",
+              "name_th": "ข้อกำหนดมาตรฐาน ISO 9001:2015",
+              "name_en": "ISO 9001:2015 Requirements",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, Quality Management, Audit, Document Control",
+              "status": "Active"
+            },
+            {
+              "code": "QMS-01A",
+              "name_th": "ข้อกำหนดมาตรฐาน ISO 9001:2015",
+              "name_en": "ISO 9001:2015 Requirements with Climate Action Amendment",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, Quality Management, Audit, Document Control",
+              "status": "Active"
+            },
+            {
+              "code": "QMS-02",
+              "name_th": "การระบุและประเมินความเสี่ยง",
+              "name_en": "Addressing risks and opportunities",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, Quality Management, Audit, Document Control",
+              "status": "Active"
+            },
+            {
+              "code": "QMS-03",
+              "name_th": "การเขียนเอกสารตามมาตรฐาน ISO9001",
+              "name_en": "ISO9001: 2015 Document Writing",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, Quality Management, Audit, Document Control",
+              "status": "Active"
+            },
+            {
+              "code": "QMS-04",
+              "name_th": "การควบคุมเอกสารข้อมูล",
+              "name_en": "Control of documented Information",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, Quality Management, Audit, Document Control",
+              "status": "Active"
+            },
+            {
+              "code": "QMS-05",
+              "name_th": "การควบคุมเครื่องมือวัดตามมาตรฐาน ISO9001",
+              "name_en": "Calibration in ISO9001: 2015",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, Quality Management, Audit, Document Control",
+              "status": "Active"
+            },
+            {
+              "code": "QMS-06",
+              "name_th": "การตรวจติดตามภายในระบบบริหารคุณภาพ ISO 9001",
+              "name_en": "ISO 9001 Internal Audit",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, Quality Management, Audit, Document Control",
+              "status": "Active"
+            },
+            {
+              "code": "QMS-06A",
+              "name_th": "การตรวจติดตามภายในระบบบริหารคุณภาพ ISO 9001",
+              "name_en": "ISO 9001 Internal Audit with Climate Action Amendment",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, Quality Management, Audit, Document Control",
+              "status": "Active"
+            },
+            {
+              "code": "QMS-07",
+              "name_th": "การดูแลประสิทธิผลของระบบบริหารคุณภาพสำหรับผู้จัดการ",
+              "name_en": "Maintaining QMS Effectiveness for Managers",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, Quality Management, Audit, Document Control",
+              "status": "Active"
+            },
+            {
+              "code": "QMS-08",
+              "name_th": "เทคนิคการตรวจติดตาม ISO9001: 2015 ขั้นประยุกต์",
+              "name_en": "ISO 9001 Advanced Audit Technique",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, Quality Management, Audit, Document Control",
+              "status": "Active"
+            },
+            {
+              "code": "QMS-09",
+              "name_th": "เทคนิคการตอบ CAR อย่างมีประสิทธิผล",
+              "name_en": "Effective CAR Response Techniques",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, Quality Management, Audit, Document Control",
+              "status": "Active"
+            },
+            {
+              "code": "QMS-10",
+              "name_th": "การวิเคราะห์ CAR เพื่อการปรับปรุงอย่างต่อเนื่อง",
+              "name_en": "CAR Analysis for Continuous Improvement",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, Quality Management, Audit, Document Control",
+              "status": "Active"
+            },
+            {
+              "code": "QMS-11",
+              "name_th": "สร้างจิตสำนึกด้านคุณภาพตาม ISO 9001",
+              "name_en": "Quality Awareness in ISO 9001",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, Quality Management, Audit, Document Control",
+              "status": "Active"
+            },
+            {
+              "code": "QMS-12",
+              "name_th": "หัวหน้าผู้ตรวจประเมินระบบ ISO9001: 2015",
+              "name_en": "ISO9001: 2015 Lead Auditor",
+              "days": 5.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, Quality Management, Audit, Document Control",
+              "status": "Active"
+            },
+            {
+              "code": "QMS-13",
+              "name_th": "การเตรียมความพร้อมสู่มาตรฐาน ISO 9001:2026 ฉบับร่างคณะกรรมการ",
+              "name_en": "CD2",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, Quality Management, Audit, Document Control",
+              "status": "Active"
+            },
+            {
+              "code": "QMS-14",
+              "name_th": "ทำความเข้าใจ ISO DIS 9001:2025 ร่างมาตรฐานระบบการจัดการคุณภาพ",
+              "name_en": "Understanding ISO DIS 9001 2025 Draft Quality Management System",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, Quality Management, Audit, Document Control",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "name": "IATF 16949",
+          "count": 38,
+          "courses": [
+            {
+              "code": "DIP-01",
+              "name_th": "ถอดรหัส IATF 16949: 2016 for QMR and Management Team",
+              "name_en": "IATF 16949: 2016 for QMR & Management Team",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "DIP-02",
+              "name_th": "เจาะยุทธศาสตร์สร้างนวัตกรรมป้องกันความผิดพลาดของการผลิตในระบบ IATF 16949 &Industrial 4.0",
+              "name_en": "Industrial Automation for Engineer in IATF 16949 & Industrial 4.0",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "DIP-03",
+              "name_th": "รู้รอบทิศกับเทคนิคในกระบวนการ เพื่อเพิ่มผลผลิต",
+              "name_en": "Plastic Process Design & Development Strategy",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "DIP-04",
+              "name_th": "ผ่าทางตันการกำหนดมาตรการป้องกันและควบคุมกระบวนการด้วย FMEA และControl Plan ใน IATF 16969: 2016",
+              "name_en": "FMEA and Control Plan in IATF 16949: 2016",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "DIP-05",
+              "name_th": "การออกแบบความเชื่อมโยงระหว่าง FMEA, SPC, Error Proofing& Control Plan ในระบบ IATF 16949",
+              "name_en": "Link FMEA, SPC, Error Proofing & Control Plan in IATF16949",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "DIP-06",
+              "name_th": "การออกแบบและจัดตั้งระบบการผลิตแบบลีนในระบบ IATF 16949",
+              "name_en": "Lean Manufacturing System in IATF 16949",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "DIP-07",
+              "name_th": "กลยุทธการบริหารโครงการผลิตสินค้าใหม่ New Model ในระบบ IATF 16949: 2016",
+              "name_en": "New Model Strategic Management in IATF 16949: 2016",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "DIP-08",
+              "name_th": "โคตรเซียน IATF 16949: 2016",
+              "name_en": "IATF 16949: 2016 Lead Implementer",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "DIP-09",
+              "name_th": "สุดยอดวิชา IATF 16949: 2016",
+              "name_en": "IATF 16949: 2016 Professional",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "DIP-10",
+              "name_th": "ผ่าเทคนิคการป้องกันความผิดพลาดด้วย FMEAs และ Control Plan",
+              "name_en": "Error Proofing Technique by FMEA and Control Plan",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "DIP-11",
+              "name_th": "การกำหนดมาตรการป้องกันด้วยเทคนิค FMEA และ Control plan ในอุตสาหกรรมอิเล็คทรอนิกส์ Process Prevention by FMEA and Control plan in Electronic Industries",
+              "name_en": "Process Prevention by FMEA and Control Plan in Electronic Industries",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "DIP-12",
+              "name_th": "เทคนิคการบูรณาการข้อมูลระหว่าง FMEA, SPC, Error proofing และ Control plan ในระบบ IATF 16949",
+              "name_en": "Data Integrated between FMEA, SPC, Error proofing and Control plan in IATF 16949",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-01",
+              "name_th": "ข้อกำหนดมาตรฐาน IATF 16949",
+              "name_en": "IATF 16949 Requirements",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-02",
+              "name_th": "การตรวจติดตามภายในมาตรฐาน IATF 16949",
+              "name_en": "IATF 16949 Internal Audit",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-03",
+              "name_th": "การพัฒนาผู้ขายตามมาตรฐาน IATF 16949",
+              "name_en": "IATF 16949 Supplier Quality Development",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-04",
+              "name_th": "ระบบการผลิตแบบลีน",
+              "name_en": "LMS – Lean Manufacturing System",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-05",
+              "name_th": "SPC-ควบคุมกระบวนการด้วยเทคนิคสถิติ",
+              "name_en": "Statistical Process Control 2nd",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-06",
+              "name_th": "เทคนิคสถิติสำหรับควบคุมกระบวนการขั้นสูง",
+              "name_en": "Advance SPC",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-07",
+              "name_th": "MSA-การวิเคราะห์ระบบการวัด",
+              "name_en": "Measurement system analysis 4th",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-08",
+              "name_th": "FMEA-การวิเคราะห์ความล้มเหลวและผลกระทบ",
+              "name_en": "Failure mode & effect analysis 4th",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-09A",
+              "name_th": "APQP-วางแผนคุณภาพผลิตภัณฑ์ล่วงหน้า",
+              "name_en": "Advance production quality planning 3rd , March 2024",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-10",
+              "name_th": "PPAP-การอนุมัติชิ้นส่วนก่อนผลิต",
+              "name_en": "Production parts approval process 4th",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-11",
+              "name_th": "ขั้นตอนการแก้ปัญหาอย่างเป็นระบบด้วยเทคนิค 8-D",
+              "name_en": "Corrective Action by 8-D",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-12",
+              "name_th": "สรุป Core Tools",
+              "name_en": "FMEA, SPC, MSA, APQP, PPAP",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-13",
+              "name_th": "หัวหน้าผู้ตรวจประเมินระบบ IATF 16949",
+              "name_en": "IATF16949: 2016 Lead Auditor",
+              "days": 5.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-14",
+              "name_th": "การตรวจติดตามกระบวนการผลิตและสินค้าในระบบ IATF",
+              "name_en": "IATF 16949 Process & Product Audit",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-15",
+              "name_th": "การบริหารความต่อเนื่องทางธุรกิจของ IATF 16949 ตามข้อกำหนด 8.4.1.2",
+              "name_en": "Business Continuity Management in IATF 16949 (Clause 8.4.1.2)",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-16",
+              "name_th": "การตรวจสอบกระบวนการแบบเลเยอร์",
+              "name_en": "CQI-8 - Layered Process Audit Technique",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-17",
+              "name_th": "FMEA-การวิเคราะห์ความล้มเหลวและผลกระทบ Failure mode & effect analysis",
+              "name_en": "AIAG&VDA",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-18",
+              "name_th": "ทบทวนการออกแบบตามโหมดความล้มเหลว DEBFM",
+              "name_en": "Design review based on Failure Mode",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-19",
+              "name_th": "การใช้โปรแกรมสถิติ กับ ระบบป้องกันความผิดพลาด & สมองกลฝังตัว ในระบบ IATF 16949",
+              "name_en": "SPC Programming and Error proofing & Embedded system Technique in IATF 16949",
+              "days": 4.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-20",
+              "name_th": "สร้างระบบการผลิตอัตโนมัติด้วย FMEA สำหรับการผลิตแบบ Lean ใน IATF 16949",
+              "name_en": "Building Automated Production with FMEA for Lean Manufacturing in IATF 16949",
+              "days": 4.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-21",
+              "name_th": "VDA 6.3 การตรวจติดตามกระบวนการผลิต",
+              "name_en": "VDA 6.3 Process Audit",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-22",
+              "name_th": "VDA 6.5 การตรวจติดตามผลิตภัณฑ์",
+              "name_en": "VDA 6.5 Product Audit",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-23",
+              "name_th": "The Rules for achieving and maintaining IATF Recognition 6th Edition for IATF 16949",
+              "name_en": "IATF Rules 6th Edition",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-24",
+              "name_th": "การควบคุมเอกสารข้อมูลในระบบ IATF 16949",
+              "name_en": "Control of documented Information",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-25",
+              "name_th": "แนวทาง AIAG–VDA SPC & MSA New Edition",
+              "name_en": "Direction to AIAG–VDA SPC & MSA New Edition",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            },
+            {
+              "code": "IATF-26",
+              "name_th": "การบริหารความเสี่ยงตาม ISO 9001 และ IATF 16949",
+              "name_en": "Risk Management ISO 9001 & IATF16949",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IATF 16949, Automotive, FMEA, SPC, MSA, APQP, PPAP, Core Tools",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "ISO 14001 EMS",
+          "count": 18,
+          "courses": [
+            {
+              "code": "EMS-01",
+              "name_th": "ข้อกำหนดระบบบริหารสิ่งแวดล้อม ISO 14001: 2015",
+              "name_en": "ISO 14001 Requirements",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 14001, Environmental, Audit, Legal, Carbon",
+              "status": "Active"
+            },
+            {
+              "code": "EMS-02",
+              "name_th": "การควบคุมเอกสารและข้อมูล",
+              "name_en": "Documents and Records Controlling",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 14001, Environmental, Audit, Legal, Carbon",
+              "status": "Active"
+            },
+            {
+              "code": "EMS-03",
+              "name_th": "การระบุประเด็นปัญหาและผลกระทบด้านสิ่งแวดล้อม",
+              "name_en": "ISO 14001 Environmental Aspect",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 14001, Environmental, Audit, Legal, Carbon",
+              "status": "Active"
+            },
+            {
+              "code": "EMS-04",
+              "name_th": "กฎหมายสิ่งแวดล้อม",
+              "name_en": "Legal Requirement in ISO 14001",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 14001, Environmental, Audit, Legal, Carbon",
+              "status": "Active"
+            },
+            {
+              "code": "EMS-05",
+              "name_th": "การตรวจติดตามภายในด้านสิ่งแวดล้อม",
+              "name_en": "ISO 14001 Internal Audit",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO 14001, Environmental, Audit, Legal, Carbon",
+              "status": "Active"
+            },
+            {
+              "code": "EMS-06",
+              "name_th": "จิตสำนึกด้านสิ่งแวดล้อม",
+              "name_en": "Environmental Awareness",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 14001, Environmental, Audit, Legal, Carbon",
+              "status": "Active"
+            },
+            {
+              "code": "EMS-07",
+              "name_th": "การจัดการสารเคมีหกรั่วไหล",
+              "name_en": "Handling of chemical spills",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 14001, Environmental, Audit, Legal, Carbon",
+              "status": "Active"
+            },
+            {
+              "code": "EMS-08",
+              "name_th": "เทคนิคการตอบ CAR & PAR",
+              "name_en": "EMS",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 14001, Environmental, Audit, Legal, Carbon",
+              "status": "Active"
+            },
+            {
+              "code": "EMS-09",
+              "name_th": "การวิเคราะห์ CAR & PAR เพื่อการปรับปรุงอย่างต่อเนื่อง สำหรับ ISO 14001",
+              "name_en": "CAR & PAR Analysis for Continuous Improvement in ISO 14001",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 14001, Environmental, Audit, Legal, Carbon",
+              "status": "Active"
+            },
+            {
+              "code": "EMS-10",
+              "name_th": "ควบคุมมลพิษน้ำทิ้งจากอุตสาหกรรม",
+              "name_en": "Industrial Wastewater Pollution Control",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 14001, Environmental, Audit, Legal, Carbon",
+              "status": "Active"
+            },
+            {
+              "code": "EMS-11",
+              "name_th": "ควบคุมมลพิษกากอุตสาหกรรม",
+              "name_en": "Industrial Waste Management and Control",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 14001, Environmental, Audit, Legal, Carbon",
+              "status": "Active"
+            },
+            {
+              "code": "EMS-12",
+              "name_th": "การเพิ่มผลผลิตสีเขียว",
+              "name_en": "Green Productivity",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 14001, Environmental, Audit, Legal, Carbon",
+              "status": "Active"
+            },
+            {
+              "code": "EMS-13",
+              "name_th": "หัวหน้าผู้ตรวจประเมินระบบ ISO14001: 2015",
+              "name_en": "ISO14001 Lead Auditor",
+              "days": 5.0,
+              "target_audience": "",
+              "keywords": "ISO 14001, Environmental, Audit, Legal, Carbon",
+              "status": "Active"
+            },
+            {
+              "code": "EMS-14",
+              "name_th": "สร้างจิตสำนึกด้านสิ่งแวดล้อม ISO 14001 Environmental Awareness",
+              "name_en": "ISO 14001 Environmental Awareness",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 14001, Environmental, Audit, Legal, Carbon",
+              "status": "Active"
+            },
+            {
+              "code": "EMS-15",
+              "name_th": "กฎระเบียบ RoHS & WEEE",
+              "name_en": "RoHS & WEEE Regulations",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 14001, Environmental, Audit, Legal, Carbon",
+              "status": "Active"
+            },
+            {
+              "code": "EMS-16",
+              "name_th": "ระบบบริหารลดผลกระทบภาวะโลกร้อน",
+              "name_en": "Global Worming Management System",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 14001, Environmental, Audit, Legal, Carbon",
+              "status": "Active"
+            },
+            {
+              "code": "EMS-17",
+              "name_th": "การตรวจประเมินระบบบริหารคุณภาพและสิ่งแวดล้อม",
+              "name_en": "QMS & QME Audit",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "ISO 14001, Environmental, Audit, Legal, Carbon",
+              "status": "Active"
+            },
+            {
+              "code": "EMS-18",
+              "name_th": "การประเมิน วัฏจักรชีวิตของผลิตภัณฑ์ในระบบ ISO14001",
+              "name_en": "Product Life Cycle Assessment in ISO 14001",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 14001, Environmental, Audit, Legal, Carbon",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "name": "ISO 14064 GHG",
+          "count": 4,
+          "courses": [
+            {
+              "code": "GHG-01",
+              "name_th": "การประเมิน Carbon Footprint องค์กร ตาม ISO 14064 ด้วย ACAMP",
+              "name_en": "ISO 14064 CFO Assessment with ACAMP",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO 14064, GHG, Carbon, ACAMP, Emissions",
+              "status": "Active"
+            },
+            {
+              "code": "GHG-02",
+              "name_th": "(สงวนไว้ — อยู่ระหว่างพัฒนาเนื้อหา)",
+              "name_en": "(Reserved — Content Pending)",
+              "days": null,
+              "target_audience": "",
+              "keywords": "ISO 14064, GHG, Carbon, ACAMP, Emissions",
+              "status": "Active"
+            },
+            {
+              "code": "GHG-03",
+              "name_th": "(สงวนไว้ — อยู่ระหว่างพัฒนาเนื้อหา)",
+              "name_en": "(Reserved — Content Pending)",
+              "days": null,
+              "target_audience": "",
+              "keywords": "ISO 14064, GHG, Carbon, ACAMP, Emissions",
+              "status": "Active"
+            },
+            {
+              "code": "GHG-04",
+              "name_th": "(สงวนไว้ — อยู่ระหว่างพัฒนาเนื้อหา)",
+              "name_en": "(Reserved — Content Pending)",
+              "days": null,
+              "target_audience": "",
+              "keywords": "ISO 14064, GHG, Carbon, ACAMP, Emissions",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "name": "Integrated MS (IMS)",
+          "count": 8,
+          "courses": [
+            {
+              "code": "IMS-04",
+              "name_th": "ข้อกำหนด ISO9001 & IATF16949 & ISO14001 for Semnior",
+              "name_en": "ISO 9001, IATF 16949 and ISO 14001 Requirements for Senior Management",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, ISO 14001, ISO 45001, IATF 16949, Integrated Audit",
+              "status": "Active"
+            },
+            {
+              "code": "IMS-05",
+              "name_th": "ข้อกำหนด ISO9001 & IATF16949 & ISO14001 for Top Management",
+              "name_en": "ISO 9001, IATF 16949 and ISO 14001 Requirements for Top Management",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, ISO 14001, ISO 45001, IATF 16949, Integrated Audit",
+              "status": "Active"
+            },
+            {
+              "code": "IMS-06",
+              "name_th": "การตรวจติดตามภายในมาตรฐาน ISO 9001, ISO14001 ISO45001",
+              "name_en": "ISO 9001 ISO14001 ISO45001 Internal Audit",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, ISO 14001, ISO 45001, IATF 16949, Integrated Audit",
+              "status": "Active"
+            },
+            {
+              "code": "IMS-07",
+              "name_th": "การตรวจติดตามภายในระบบบูรณาการ ISO 9001, ISO 14001, ISO 45001 และ TLS 8001",
+              "name_en": "IMS ISO9001, ISO14001, ISO45001, TLS8001 Internal Audit",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, ISO 14001, ISO 45001, IATF 16949, Integrated Audit",
+              "status": "Active"
+            },
+            {
+              "code": "Q&E-01",
+              "name_th": "การตรวจติดตามภายในมาตรฐาน IATF 16949 และ ISO14001",
+              "name_en": "IATF 16949 and 14001 Internal Audit",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, ISO 14001, ISO 45001, IATF 16949, Integrated Audit",
+              "status": "Active"
+            },
+            {
+              "code": "Q&E-02",
+              "name_th": "การตรวจติดตามภายในมาตรฐาน ISO 9001 และ 14001",
+              "name_en": "ISO 9001 and 14001 Internal Audit",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, ISO 14001, ISO 45001, IATF 16949, Integrated Audit",
+              "status": "Active"
+            },
+            {
+              "code": "Q&E-03",
+              "name_th": "ข้อกำหนดมาตรฐาน ISO 9001 และ 14001",
+              "name_en": "ISO 9001 and 14001 Requirements",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, ISO 14001, ISO 45001, IATF 16949, Integrated Audit",
+              "status": "Active"
+            },
+            {
+              "code": "Q&E-04",
+              "name_th": "ข้อกำหนดมาตรฐาน ISO 9001, 14001 และ ISO45001",
+              "name_en": "Understanding ISO 9001, 14001, 45001 Requirements",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO 9001, ISO 14001, ISO 45001, IATF 16949, Integrated Audit",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "name": "IECQ QC 080000",
+          "count": 8,
+          "courses": [
+            {
+              "code": "IECQ-01",
+              "name_th": "การระงับใช้สารอันตรายและการกำจัดซากอุปกรณ์ไฟฟ้า",
+              "name_en": "RoHS & WEEE",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "IECQ, QC 080000, RoHS, WEEE, Hazardous Substance",
+              "status": "Active"
+            },
+            {
+              "code": "IECQ-02",
+              "name_th": "ข้อกำหนดมาตรฐาน QC 080000 : 2017",
+              "name_en": "QC 080000:2017 Requirements",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "IECQ, QC 080000, RoHS, WEEE, Hazardous Substance",
+              "status": "Active"
+            },
+            {
+              "code": "IECQ-03",
+              "name_th": "การตรวจติดตามภายในมาตรฐาน QC 080000",
+              "name_en": "QC 080000 Internal Audit",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "IECQ, QC 080000, RoHS, WEEE, Hazardous Substance",
+              "status": "Active"
+            },
+            {
+              "code": "IECQ-04",
+              "name_th": "การจัดทำระบบเอกสาร RoHS & WEEE ร่วมกับ ISO9001",
+              "name_en": "RoHS & WEEE Documentation Integrated with ISO 9001",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "IECQ, QC 080000, RoHS, WEEE, Hazardous Substance",
+              "status": "Active"
+            },
+            {
+              "code": "IECQ-05",
+              "name_th": "การเขียนคู่มือคุณภาพ QC 080000",
+              "name_en": "RoHS & WEEE",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "IECQ, QC 080000, RoHS, WEEE, Hazardous Substance",
+              "status": "Active"
+            },
+            {
+              "code": "IECQ-06",
+              "name_th": "การควบคุมคลังสินค้า QC 080000",
+              "name_en": "RoHS & WEEE",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "IECQ, QC 080000, RoHS, WEEE, Hazardous Substance",
+              "status": "Active"
+            },
+            {
+              "code": "IECQ-07",
+              "name_th": "การควบคุมกระบวนการผลิต QC 080000",
+              "name_en": "RoHS & WEEE",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "IECQ, QC 080000, RoHS, WEEE, Hazardous Substance",
+              "status": "Active"
+            },
+            {
+              "code": "IECQ-08",
+              "name_th": "การตรวจสอบและประกันคุณภาพ QC 080000",
+              "name_en": "RoHS & WEEE",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "IECQ, QC 080000, RoHS, WEEE, Hazardous Substance",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "name": "ISO 45001 OHS",
+          "count": 5,
+          "courses": [
+            {
+              "code": "OS-01",
+              "name_th": "ข้อกำหนดมาตรฐาน ISO 45001 Requirements",
+              "name_en": "ISO 45001 Requirements",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 45001, Safety, Occupational Health, Risk Assessment",
+              "status": "Active"
+            },
+            {
+              "code": "OS-02",
+              "name_th": "การระบุอันตรายและประเมินความเสี่ยง",
+              "name_en": "Risk Assessment",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO 45001, Safety, Occupational Health, Risk Assessment",
+              "status": "Active"
+            },
+            {
+              "code": "OS-03",
+              "name_th": "กฏหมายความปลอดภัย",
+              "name_en": "Safety Legal",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 45001, Safety, Occupational Health, Risk Assessment",
+              "status": "Active"
+            },
+            {
+              "code": "OS-04",
+              "name_th": "การตรวจติดตามภายใน ระบบบริหารอาชีวอนามัยและความปลอดภัย ISO 45001",
+              "name_en": "ISO 45001 OHS Internal Audit",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO 45001, Safety, Occupational Health, Risk Assessment",
+              "status": "Active"
+            },
+            {
+              "code": "OS-05",
+              "name_th": "จิตสำนึกด้านความปลอดภัย",
+              "name_en": "Safety Awareness",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 45001, Safety, Occupational Health, Risk Assessment",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "name": "ISO/IEC 17025",
+          "count": 3,
+          "courses": [
+            {
+              "code": "IEC-01",
+              "name_th": "ข้อกำหนดมาตรฐาน ISO/IEC 17025",
+              "name_en": "ISO/IEC 17025: 2017 Requirements",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO/IEC 17025, Laboratory, Calibration, Measurement",
+              "status": "Active"
+            },
+            {
+              "code": "IEC-02",
+              "name_th": "การตรวจติดตามภายในตามมาตรฐาน ISO/IEC 17025",
+              "name_en": "ISO/IEC 17025 Internal audit",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO/IEC 17025, Laboratory, Calibration, Measurement",
+              "status": "Active"
+            },
+            {
+              "code": "IEC-03",
+              "name_th": "การประมาณค่าความไม่แน่นอนของระบบการวัด",
+              "name_en": "Uncertainty of Measurement",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO/IEC 17025, Laboratory, Calibration, Measurement",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "name": "Carbon Footprint",
+          "count": 1,
+          "courses": [
+            {
+              "code": "CF-01",
+              "name_th": "Carbon Footprint Mastery เส้นทางสู่ความยั่งยืน",
+              "name_en": "Carbon Footprint Mastery: Pathway to Sustainability",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Carbon Footprint, Sustainability, GHG, ESG",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 19,
+          "name": "ISO 13485 Medical",
+          "count": 4,
+          "courses": [
+            {
+              "code": "MD-03",
+              "name_th": "การบริหารความเสี่ยงสำหรับเครื่องมือแพทย์ตาม ISO 14971",
+              "name_en": "ISO 14971 Risk management to medical devices",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO 13485, Medical Device, Quality, Risk Management",
+              "status": "Active"
+            },
+            {
+              "code": "MD-04",
+              "name_th": "การประยุกต์ใช้แนวทางตามความเสี่ยงสำหรับ QMS ISO 13485",
+              "name_en": "Applying a Risk-Based approach for QMS ISO 13485",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 13485, Medical Device, Quality, Risk Management",
+              "status": "Active"
+            },
+            {
+              "code": "Q-1107",
+              "name_th": "ข้อกำหนดมาตรฐาน ISO 13485: 2016",
+              "name_en": "ISO 13485 Requirements",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "ISO 13485, Medical Device, Quality, Risk Management",
+              "status": "Active"
+            },
+            {
+              "code": "Q-1108",
+              "name_th": "การตรวจติดตามภายในตามมาตรฐาน ISO 13485",
+              "name_en": "ISO 13485 Internal audit",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "ISO 13485, Medical Device, Quality, Risk Management",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 20,
+          "name": "CCC Compliance",
+          "count": 7,
+          "courses": [
+            {
+              "code": "CCC-2501",
+              "name_th": "ระบบการรับรองบังคับของประเทศจีน (CCC)",
+              "name_en": "Introduction to China Compulsory Certification (CCC)",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "CCC, China Certification, Factory Inspection, RoHS, CNCA",
+              "status": "Active"
+            },
+            {
+              "code": "CCC-2502",
+              "name_th": "การวางแผนโครงการ CCC  6 เฟส และการจัดทำเอกสารประกอบ",
+              "name_en": "CCC Project Plan (6 Phases) – Documentation",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "CCC, China Certification, Factory Inspection, RoHS, CNCA",
+              "status": "Active"
+            },
+            {
+              "code": "CCC-2503",
+              "name_th": "ข้อกำหนดการตรวจโรงงานตามมาตรฐาน CNCA-C09-01:2023",
+              "name_en": "CNCA-C09-01:2023 Factory Inspection Requirements (Electronic Product)",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "CCC, China Certification, Factory Inspection, RoHS, CNCA",
+              "status": "Active"
+            },
+            {
+              "code": "CCC-2504",
+              "name_th": "ข้อกำหนดการตรวจโรงงานตาม CNCA-C21-01:2024 และการควบคุมความสอดคล้องของผลิตภัณฑ์ 🇬🇧",
+              "name_en": "CNCA-C21-01:2024 Factory Inspection Requirements & Product Consistency Control (Household Appliance)",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "CCC, China Certification, Factory Inspection, RoHS, CNCA",
+              "status": "Active"
+            },
+            {
+              "code": "CCC-2505",
+              "name_th": "มาตรฐาน GB 18582-2020 ข้อกำหนดการจำกัดสารอันตรายในสีทาผนังและสีย้อมสถาปัตยกรรม",
+              "name_en": "GB 18582-2020 Limit of harmful substances of architectural wall coatings",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "CCC, China Certification, Factory Inspection, RoHS, CNCA",
+              "status": "Active"
+            },
+            {
+              "code": "CCC-2506",
+              "name_th": "การตรวจประเมินภายในระบบ CCC และการเตรียมความพร้อมก่อนการตรวจโรงงาน",
+              "name_en": "CCC Internal Audit and Factory Inspection Readiness",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "CCC, China Certification, Factory Inspection, RoHS, CNCA",
+              "status": "Active"
+            },
+            {
+              "code": "CCC-2507",
+              "name_th": "CCC-2507_Product_Classification_CCC_Certification",
+              "name_en": "CCC Product Classification and Certification",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "CCC, China Certification, Factory Inspection, RoHS, CNCA",
+              "status": "Active"
+            }
+          ]
+        }
+      ],
+      "total": 112
+    },
+    {
+      "group": "Productivity Improvement Courses",
+      "categories": [
+        {
+          "id": 21,
+          "name": "Quality Improvement – 5S",
+          "count": 11,
+          "courses": [
+            {
+              "code": "5S-01",
+              "name_th": "การจัดทำมาตรฐาน 5 ส.",
+              "name_en": "5S Standard Setting",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Productivity, 5S, Visual Management, Workplace Organization",
+              "status": "Active"
+            },
+            {
+              "code": "5S-02",
+              "name_th": "5 ส. เพื่อเพิ่มผลผลิต",
+              "name_en": "5 S for productivity",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Productivity, 5S, Visual Management, Workplace Organization",
+              "status": "Active"
+            },
+            {
+              "code": "5S-03",
+              "name_th": "5 ส. สำหรับงานบริการ สำนักงาน/โรงแรม",
+              "name_en": "5 S for Services",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Productivity, 5S, Visual Management, Workplace Organization",
+              "status": "Active"
+            },
+            {
+              "code": "5S-04",
+              "name_th": "เทคนิคการจัดการ 5-ส. และการแก้ไขปัญหา",
+              "name_en": "5S Management Techniques and Problem Solving",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Productivity, 5S, Visual Management, Workplace Organization",
+              "status": "Active"
+            },
+            {
+              "code": "5S-05",
+              "name_th": "5 ส. เส้นทางสู่การพัฒนาระบบคุณภาพขององค์กร",
+              "name_en": "5S: Pathway to Organizational Quality System Development",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Productivity, 5S, Visual Management, Workplace Organization",
+              "status": "Active"
+            },
+            {
+              "code": "5S-06",
+              "name_th": "กลยุทธ์ เพิ่มประสิทธิภาพ 5 ส. อย่างต่อเนื่อง",
+              "name_en": "Strategies for Continuous 5S Efficiency Improvement",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Productivity, 5S, Visual Management, Workplace Organization",
+              "status": "Active"
+            },
+            {
+              "code": "5S-07",
+              "name_th": "เทคนิคการดำเนินกิจกรรม 5ส. แบบยั่งยืนและต่อเนื่อง",
+              "name_en": "5S Implementation and Continuing Refinement",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Productivity, 5S, Visual Management, Workplace Organization",
+              "status": "Active"
+            },
+            {
+              "code": "5S-08",
+              "name_th": "เทคนิคกลยุทธ์การตรวจ 5ส.",
+              "name_en": "5S Audit Strategy Techniques",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Productivity, 5S, Visual Management, Workplace Organization",
+              "status": "Active"
+            },
+            {
+              "code": "5S-09",
+              "name_th": "ตรวจ 5ส. อย่างไรได้ทั้งใจและงาน",
+              "name_en": "How to Conduct a Meaningful 5S Audit",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Productivity, 5S, Visual Management, Workplace Organization",
+              "status": "Active"
+            },
+            {
+              "code": "5S-10",
+              "name_th": "บทบาทหน้าที่ของคณะกรรมการ 5ส.",
+              "name_en": "Roles and Responsibilities of the 5S Committee",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Productivity, 5S, Visual Management, Workplace Organization",
+              "status": "Active"
+            },
+            {
+              "code": "5S-11",
+              "name_th": "การจัดการประจำวันด้วยเทคนิค 5ส",
+              "name_en": "Daily Management by 5S. Technique",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Productivity, 5S, Visual Management, Workplace Organization",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 22,
+          "name": "Quality Improvement – QCC",
+          "count": 19,
+          "courses": [
+            {
+              "code": "QCC-01",
+              "name_th": "QC Story-การแก้ไขปัญหาอย่างเป็นระบบ",
+              "name_en": "QC Story – Systematic Problem Solving",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Quality, QCC, QC 7 Tools, Problem Solving, Circle Activity",
+              "status": "Active"
+            },
+            {
+              "code": "QCC-02",
+              "name_th": "เครื่องมือคิวซี 7 ประการ",
+              "name_en": "QC 7 Tools",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Quality, QCC, QC 7 Tools, Problem Solving, Circle Activity",
+              "status": "Active"
+            },
+            {
+              "code": "QCC-03",
+              "name_th": "เครื่องมือคิวซีใหม่ 7 ประการ",
+              "name_en": "QC New 7 Tools",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Quality, QCC, QC 7 Tools, Problem Solving, Circle Activity",
+              "status": "Active"
+            },
+            {
+              "code": "QCC-04",
+              "name_th": "กิจกรรมกลุ่มปรับปรุงคุณภาพ",
+              "name_en": "Quality Control Circle; QCC",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Quality, QCC, QC 7 Tools, Problem Solving, Circle Activity",
+              "status": "Active"
+            },
+            {
+              "code": "QCC-05",
+              "name_th": "ขั้นตอนการแก้ปัญหาด้วยเทคนิคคิวซี",
+              "name_en": "Problem solving with QC Story",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Quality, QCC, QC 7 Tools, Problem Solving, Circle Activity",
+              "status": "Active"
+            },
+            {
+              "code": "QCC-06",
+              "name_th": "โครงการ QCC ขั้น 1 การค้นหาปัญหาและเลือกปัญหา",
+              "name_en": "QCC Project Step 1: Problem Identification and Selection",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Quality, QCC, QC 7 Tools, Problem Solving, Circle Activity",
+              "status": "Active"
+            },
+            {
+              "code": "QCC-07",
+              "name_th": "โครงการ QCC ขั้น 2,3 สังเกตอาการและตั้งเป้าหมาย",
+              "name_en": "QCC Project Steps 2 & 3: Observation and Target Setting",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "Quality, QCC, QC 7 Tools, Problem Solving, Circle Activity",
+              "status": "Active"
+            },
+            {
+              "code": "QCC-08",
+              "name_th": "โครงการ QCC ขั้น 4 วิเคราะห์สาเหตุ",
+              "name_en": "QCC Project Step 4: Root Cause Analysis",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Quality, QCC, QC 7 Tools, Problem Solving, Circle Activity",
+              "status": "Active"
+            },
+            {
+              "code": "QCC-09",
+              "name_th": "โครงการ QCC ขั้น 5 การค้นหามาตรการแก้ไข และเลือกมาตรการแก้ไข",
+              "name_en": "QCC Project Step 5: Finding and Selecting Countermeasures",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Quality, QCC, QC 7 Tools, Problem Solving, Circle Activity",
+              "status": "Active"
+            },
+            {
+              "code": "QCC-10",
+              "name_th": "โครงการ QCC ขั้น 6,7 ติดตามผล และจัดทำมาตรฐาน",
+              "name_en": "QCC Project Steps 6 & 7: Follow-up and Standardization",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Quality, QCC, QC 7 Tools, Problem Solving, Circle Activity",
+              "status": "Active"
+            },
+            {
+              "code": "QCC-11",
+              "name_th": "เทคนิคการทำ QCC เพื่อเพิ่มผลผลิตแบบยั่งยืน",
+              "name_en": "QCC Techniques for Sustainable Productivity Improvement",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Quality, QCC, QC 7 Tools, Problem Solving, Circle Activity",
+              "status": "Active"
+            },
+            {
+              "code": "QCC-12",
+              "name_th": "การควบคุมคุณภาพด้วยกิจกรรม QCC",
+              "name_en": "QCC for Quality Control",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Quality, QCC, QC 7 Tools, Problem Solving, Circle Activity",
+              "status": "Active"
+            },
+            {
+              "code": "QCC-13",
+              "name_th": "ที่ปรึกษากลุ่ม QCC",
+              "name_en": "QCC Group Advisor",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Quality, QCC, QC 7 Tools, Problem Solving, Circle Activity",
+              "status": "Active"
+            },
+            {
+              "code": "QCC-14",
+              "name_th": "การฝึกอบรมวิทยากร QCC (Train the Trainer)",
+              "name_en": "QCC Train the Trainer",
+              "days": 4.0,
+              "target_audience": "",
+              "keywords": "Quality, QCC, QC 7 Tools, Problem Solving, Circle Activity",
+              "status": "Active"
+            },
+            {
+              "code": "QCC-15",
+              "name_th": "เทคนิคการเป็นคณะกรรมการส่งเสริม QCC ที่มีประสิทธิภาพ",
+              "name_en": "Effective QCC Promotion Committee Techniques",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Quality, QCC, QC 7 Tools, Problem Solving, Circle Activity",
+              "status": "Active"
+            },
+            {
+              "code": "QCC-16",
+              "name_th": "การนำเสนอและการประยุกต์ใช้เทคนิค QCC ที่มีประสิทธิภาพ",
+              "name_en": "Effective QCC Presentation and Application Techniques",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Quality, QCC, QC 7 Tools, Problem Solving, Circle Activity",
+              "status": "Active"
+            },
+            {
+              "code": "QCC-17",
+              "name_th": "หลักการให้คะแนนและประเมินผลงานกลุ่ม QCC",
+              "name_en": "QCC Group Scoring and Evaluation Principles",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Quality, QCC, QC 7 Tools, Problem Solving, Circle Activity",
+              "status": "Active"
+            },
+            {
+              "code": "QCC-18",
+              "name_th": "เครื่องมือ QC 7 ชนิด เพื่อการแก้ไขปัญหา",
+              "name_en": "QC 7 Tools for Problem Solving",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Quality, QCC, QC 7 Tools, Problem Solving, Circle Activity",
+              "status": "Active"
+            },
+            {
+              "code": "QCC-19",
+              "name_th": "18 เครื่องมือสำหรับการควบคุมคุณภาพ",
+              "name_en": "18 Tools for Quality Control",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "Quality, QCC, QC 7 Tools, Problem Solving, Circle Activity",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "name": "Quality Improvement – Kaizen",
+          "count": 4,
+          "courses": [
+            {
+              "code": "KZ-01",
+              "name_th": "Kaizen การพัฒนาความคิด ปรับปรุงงานอย่างสร้างสรรค์",
+              "name_en": "Kaizen: Creative Thinking and Work Improvement",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Kaizen, Continuous Improvement, Suggestion, Waste Reduction",
+              "status": "Active"
+            },
+            {
+              "code": "KZ-02",
+              "name_th": "เทคนิคการ Kaizen ผ่านการดูแลอุปกรณ์ เครื่องมือ เครื่องจักรใน TPM",
+              "name_en": "Kaizen through TPM Equipment and Machine Care",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Kaizen, Continuous Improvement, Suggestion, Waste Reduction",
+              "status": "Active"
+            },
+            {
+              "code": "KZ-03",
+              "name_th": "100 ไอเดีย KAIZEN ในองค์กร",
+              "name_en": "100 Kaizen Ideas in the Organization",
+              "days": 4.0,
+              "target_audience": "",
+              "keywords": "Kaizen, Continuous Improvement, Suggestion, Waste Reduction",
+              "status": "Active"
+            },
+            {
+              "code": "KZ-04",
+              "name_th": "ลีน ไคเซ็น (Lean Kaizen)",
+              "name_en": "Lean Kaizen",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Kaizen, Continuous Improvement, Suggestion, Waste Reduction",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "name": "Toyota Production System (TPS)",
+          "count": 4,
+          "courses": [
+            {
+              "code": "TPS-01",
+              "name_th": "Toyota Production System",
+              "name_en": "TPS",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Toyota Production System, TPS, Lean, JIT",
+              "status": "Active"
+            },
+            {
+              "code": "TPS-02",
+              "name_th": "Toyota Production System",
+              "name_en": "TPS",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "Toyota Production System, TPS, Lean, JIT",
+              "status": "Active"
+            },
+            {
+              "code": "TPS-03",
+              "name_th": "Toyota Production System",
+              "name_en": "TPS",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "Toyota Production System, TPS, Lean, JIT",
+              "status": "Active"
+            },
+            {
+              "code": "TPS-04",
+              "name_th": "Toyota Production System",
+              "name_en": "TPS",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "Toyota Production System, TPS, Lean, JIT",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 25,
+          "name": "Quality Improvement – Statistics",
+          "count": 7,
+          "courses": [
+            {
+              "code": "Stat-01",
+              "name_th": "ควบคุมคุณภาพด้วยกระบวนการทางสถิติ",
+              "name_en": "Quality Control by Statistical Technique",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Statistics, SPC, MSA, DOE, Six Sigma, Minitab",
+              "status": "Active"
+            },
+            {
+              "code": "Stat-02",
+              "name_th": "การใช้โปรแกรมคอมพิวเตอร์",
+              "name_en": "Minitab, SPSS, Statistica",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Statistics, SPC, MSA, DOE, Six Sigma, Minitab",
+              "status": "Active"
+            },
+            {
+              "code": "Stat-03",
+              "name_th": "การวิเคราะห์ระบบการวัด และการปรับปรุงระบบการวัด",
+              "name_en": "Measurement System Analysis",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "Statistics, SPC, MSA, DOE, Six Sigma, Minitab",
+              "status": "Active"
+            },
+            {
+              "code": "Stat-04",
+              "name_th": "การออกแบบการทดลอง",
+              "name_en": "DOE – Design of Experiments",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Statistics, SPC, MSA, DOE, Six Sigma, Minitab",
+              "status": "Active"
+            },
+            {
+              "code": "Stat-05",
+              "name_th": "การปรับปรุงคุณภาพสู่ซิกซิกม่า",
+              "name_en": "Quality Improvement to Six Sigma",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Statistics, SPC, MSA, DOE, Six Sigma, Minitab",
+              "status": "Active"
+            },
+            {
+              "code": "Stat-06",
+              "name_th": "การตรวจสอบด้วยวิธีสุ่มตัวอย่างตาม MIL-STD-105E",
+              "name_en": "Sampling plan with MIL-STD-105E",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Statistics, SPC, MSA, DOE, Six Sigma, Minitab",
+              "status": "Active"
+            },
+            {
+              "code": "Stat-07",
+              "name_th": "การเขียนโปรแกรม SPC ควบคุมกระบวนการผลิตด้วย Excel",
+              "name_en": "Programming SPC for Production Process Control with Excel",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Statistics, SPC, MSA, DOE, Six Sigma, Minitab",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 26,
+          "name": "Quality Control (QC)",
+          "count": 3,
+          "courses": [
+            {
+              "code": "QC-01",
+              "name_th": "QA/QC มืออาชีพ",
+              "name_en": "Professional QA/QC",
+              "days": 5.0,
+              "target_audience": "",
+              "keywords": "Quality Control, QA, QC, Inspection",
+              "status": "Active"
+            },
+            {
+              "code": "QC-02",
+              "name_th": "หัวหน้าคิวซี",
+              "name_en": "Lead QC",
+              "days": 4.0,
+              "target_audience": "",
+              "keywords": "Quality Control, QA, QC, Inspection",
+              "status": "Active"
+            },
+            {
+              "code": "QC-03",
+              "name_th": "การควบคุมคุณภาพ",
+              "name_en": "QC-Quality Control",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Quality Control, QA, QC, Inspection",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "name": "Quality Improvement – Problem Solving",
+          "count": 9,
+          "courses": [
+            {
+              "code": "PS-01",
+              "name_th": "ขั้นตอนการแก้ปัญหาอย่างเป็นระบบด้วย Problem Solving",
+              "name_en": "Problem Solving Step",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Problem Solving, Root Cause Analysis, 8D, 5Why, Fishbone",
+              "status": "Active"
+            },
+            {
+              "code": "PS-02",
+              "name_th": "การแก้ปัญหาและการตัดสินใจ",
+              "name_en": "Problem Solving & Decision Making",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Problem Solving, Root Cause Analysis, 8D, 5Why, Fishbone",
+              "status": "Active"
+            },
+            {
+              "code": "PS-03",
+              "name_th": "การแก้ไขปัญหาด้วยวิธีการทางสถิติ SPS",
+              "name_en": "SPC: Statistical Problem Solving",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "Problem Solving, Root Cause Analysis, 8D, 5Why, Fishbone",
+              "status": "Active"
+            },
+            {
+              "code": "PS-04",
+              "name_th": "การวิเคราะห์สาเหตุรากเหง้า&ปฏิบัติการแก้ไข",
+              "name_en": "Root Cause Analysis & Corrective Action",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Problem Solving, Root Cause Analysis, 8D, 5Why, Fishbone",
+              "status": "Active"
+            },
+            {
+              "code": "PS-05",
+              "name_th": "การแก้ไขป้องกันปัญหาและปรับปรุงอย่างไม่หยุดยั้ง",
+              "name_en": "Non-Stop Problem Prevention and Improvement",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Problem Solving, Root Cause Analysis, 8D, 5Why, Fishbone",
+              "status": "Active"
+            },
+            {
+              "code": "PS-06",
+              "name_th": "เทคนิคการแก้ปัญหาที่หน้างานอย่างมีประสิทธิภาพ",
+              "name_en": "Correction Technique",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Problem Solving, Root Cause Analysis, 8D, 5Why, Fishbone",
+              "status": "Active"
+            },
+            {
+              "code": "PS-07",
+              "name_th": "การใช้แผนภาพก้างปลาเพื่อวิเคราะห์ปัญหาด้านคุณภาพ",
+              "name_en": "Fishbone Diagram for Quality Problem Analysis",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Problem Solving, Root Cause Analysis, 8D, 5Why, Fishbone",
+              "status": "Active"
+            },
+            {
+              "code": "PS-08",
+              "name_th": "การใช้แผนภาพก้างปลาอย่างมีประสิทธิผล",
+              "name_en": "Causes & Effect Diagram Implement by Effectiveness",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Problem Solving, Root Cause Analysis, 8D, 5Why, Fishbone",
+              "status": "Active"
+            },
+            {
+              "code": "PS-09",
+              "name_th": "การวิเคราะห์ปัญหาด้วย 5Why & 8D",
+              "name_en": "Problem Analysis with 5Why & 8D",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Problem Solving, Root Cause Analysis, 8D, 5Why, Fishbone",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 28,
+          "name": "Quality Improvement – General",
+          "count": 13,
+          "courses": [
+            {
+              "code": "Imp-01",
+              "name_th": "กิจกรรมข้อเสนอแนะ; ไคเซ็น",
+              "name_en": "Suggestion; Kaizen",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Quality Improvement, TQM, Kaizen, Zero Defect, Poka Yoke",
+              "status": "Active"
+            },
+            {
+              "code": "Imp-02",
+              "name_th": "ระบบข้อเสนอแนะเพื่อการเพิ่มผลผลิต",
+              "name_en": "Suggestion for Productivity",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Quality Improvement, TQM, Kaizen, Zero Defect, Poka Yoke",
+              "status": "Active"
+            },
+            {
+              "code": "Imp-03",
+              "name_th": "เทคนิคการป้องกันความผิดพลาด",
+              "name_en": "Error Proofing with Poka Yoke Technique",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Quality Improvement, TQM, Kaizen, Zero Defect, Poka Yoke",
+              "status": "Active"
+            },
+            {
+              "code": "Imp-04",
+              "name_th": "การจัดทำระบบของเสียเป็นศูนย์",
+              "name_en": "Zero Defect",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Quality Improvement, TQM, Kaizen, Zero Defect, Poka Yoke",
+              "status": "Active"
+            },
+            {
+              "code": "Imp-05",
+              "name_th": "การบริหารคุณภาพโดยรวม",
+              "name_en": "Total Quality Management; TQM",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Quality Improvement, TQM, Kaizen, Zero Defect, Poka Yoke",
+              "status": "Active"
+            },
+            {
+              "code": "Imp-06",
+              "name_th": "TQM - การบริหารข้ามสายงาน; Cross Functional Management",
+              "name_en": "TQM – Cross Functional Management",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Quality Improvement, TQM, Kaizen, Zero Defect, Poka Yoke",
+              "status": "Active"
+            },
+            {
+              "code": "Imp-07",
+              "name_th": "TQM - การเทียบเคียง; Benchmarking",
+              "name_en": "TQM – Benchmarking",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Quality Improvement, TQM, Kaizen, Zero Defect, Poka Yoke",
+              "status": "Active"
+            },
+            {
+              "code": "Imp-08",
+              "name_th": "TQM - วัฒนธรรมองค์กร",
+              "name_en": "TQM – Organizational Culture",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Quality Improvement, TQM, Kaizen, Zero Defect, Poka Yoke",
+              "status": "Active"
+            },
+            {
+              "code": "Imp-09",
+              "name_th": "TQA - การดำเนินระบบรางวัลคุณภาพแห่งชาติ",
+              "name_en": "TQA – National Quality Award System Implementation",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Quality Improvement, TQM, Kaizen, Zero Defect, Poka Yoke",
+              "status": "Active"
+            },
+            {
+              "code": "Imp-10",
+              "name_th": "รวมสุดยอดเทคนิคปรับปรุงคุณภาพ เพื่อลดของเสีย, ลดต้นทุน, ส่งมอบตรงเวลา",
+              "name_en": "Ultimate Quality Improvement Techniques for Waste Reduction, Cost Reduction, and On-Time Delivery",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "Quality Improvement, TQM, Kaizen, Zero Defect, Poka Yoke",
+              "status": "Active"
+            },
+            {
+              "code": "Imp-11",
+              "name_th": "จิตสำนึกด้านคุณภาพ",
+              "name_en": "Quality Awareness",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Quality Improvement, TQM, Kaizen, Zero Defect, Poka Yoke",
+              "status": "Active"
+            },
+            {
+              "code": "Imp-12",
+              "name_th": "การควบคุมคุณภาพอย่างมีประสิทธิผลสำหรับหัวหน้างาน",
+              "name_en": "Effective Quality Control for supervisor",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Quality Improvement, TQM, Kaizen, Zero Defect, Poka Yoke",
+              "status": "Active"
+            },
+            {
+              "code": "Imp-13",
+              "name_th": "พัฒนาทักษะหัวหน้างาน QC/QA",
+              "name_en": "QC-QA Leader",
+              "days": 5.0,
+              "target_audience": "",
+              "keywords": "Quality Improvement, TQM, Kaizen, Zero Defect, Poka Yoke",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 29,
+          "name": "Productivity Improvement",
+          "count": 9,
+          "courses": [
+            {
+              "code": "P-01",
+              "name_th": "เทคนิคการเพิ่มผลผลิต",
+              "name_en": "Productivity Improvement Technique",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Productivity, PDCA, Ergonomics, JIT, Visual Control",
+              "status": "Active"
+            },
+            {
+              "code": "P-02",
+              "name_th": "เทคนิคการปรับปรุงงานด้วย P-D-C-A",
+              "name_en": "Work Improvement with PDCA Technique",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Productivity, PDCA, Ergonomics, JIT, Visual Control",
+              "status": "Active"
+            },
+            {
+              "code": "P-03",
+              "name_th": "การยศาสตร์",
+              "name_en": "Ergonomics",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Productivity, PDCA, Ergonomics, JIT, Visual Control",
+              "status": "Active"
+            },
+            {
+              "code": "P-04",
+              "name_th": "การผลิตและการควบคุมคุณภาพ",
+              "name_en": "Production & Quality Control",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "Productivity, PDCA, Ergonomics, JIT, Visual Control",
+              "status": "Active"
+            },
+            {
+              "code": "P-05",
+              "name_th": "การผลิตและวางแผนการผลิต",
+              "name_en": "Production & Planning Control: PPC",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Productivity, PDCA, Ergonomics, JIT, Visual Control",
+              "status": "Active"
+            },
+            {
+              "code": "P-06",
+              "name_th": "การศึกษาเวลาเพื่อปรับปรุงงาน",
+              "name_en": "Motion & Time Study",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Productivity, PDCA, Ergonomics, JIT, Visual Control",
+              "status": "Active"
+            },
+            {
+              "code": "P-07",
+              "name_th": "ระบบควบคุมด้วยสายตา",
+              "name_en": "Visual Control System",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Productivity, PDCA, Ergonomics, JIT, Visual Control",
+              "status": "Active"
+            },
+            {
+              "code": "P-08",
+              "name_th": "การวางแผนและควบคุมการบริหารโครงการด้วยเทคนิค CPM / PERT",
+              "name_en": "CPM/PERT Project Planning and Control",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Productivity, PDCA, Ergonomics, JIT, Visual Control",
+              "status": "Active"
+            },
+            {
+              "code": "P-09",
+              "name_th": "การปรับปรุงคุณภาพเพิ่มผลผลิต",
+              "name_en": "Quality Improvement for Productivity",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Productivity, PDCA, Ergonomics, JIT, Visual Control",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 30,
+          "name": "Calibration & Measurement",
+          "count": 2,
+          "courses": [
+            {
+              "code": "Cal-01",
+              "name_th": "การสอบเทียบเครื่องมือวัดและการกำหนดความไม่แน่นอนของระบบการวัดทางอุตสาหกรรม",
+              "name_en": "Industrial Equipment Calibration and Measurement Uncertainty Determination",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Calibration, MSA, Measurement, Uncertainty",
+              "status": "Active"
+            },
+            {
+              "code": "Cal-02",
+              "name_th": "ประเมิน&วิเคราะห์ระบบการวัด สำหรับเครื่องมือวัดในโรงงาน",
+              "name_en": "MSA: Measurement System Analysis",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "Calibration, MSA, Measurement, Uncertainty",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 31,
+          "name": "Cost Reduction Techniques",
+          "count": 20,
+          "courses": [
+            {
+              "code": "C-01",
+              "name_th": "การขจัดความสูญเปล่าด้วยมูดะ",
+              "name_en": "MUDA Control",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            },
+            {
+              "code": "C-02",
+              "name_th": "ความสูญเปล่า 7+1 ประการ",
+              "name_en": "7+1 Waste",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            },
+            {
+              "code": "C-03",
+              "name_th": "เทคนิคลดรอบเวลาในการผลิต",
+              "name_en": "Cycle Time Reduction",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            },
+            {
+              "code": "C-04",
+              "name_th": "การวิเคราะห์คุณค่า/ วิศวกรรมคุณค่า",
+              "name_en": "VA/ VE",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            },
+            {
+              "code": "C-05",
+              "name_th": "ต้นทุนด้านคุณภาพที่ไม่ดี",
+              "name_en": "Cost of Poor Quality",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            },
+            {
+              "code": "C-06",
+              "name_th": "กลยุทธ์ลดต้นทุนการผลิตในโรงงาน",
+              "name_en": "Factory Production Cost Reduction Strategies",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            },
+            {
+              "code": "C-07",
+              "name_th": "วิเคราะห์และลดต้นทุน",
+              "name_en": "Cost Analysis",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            },
+            {
+              "code": "C-08",
+              "name_th": "จิตสำนึกด้านต้นทุน",
+              "name_en": "Cost Awareness",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            },
+            {
+              "code": "C-09",
+              "name_th": "จิตสำนึกด้านต้นทุนในสำนักงาน",
+              "name_en": "Office Cost Awareness",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            },
+            {
+              "code": "C-10",
+              "name_th": "กาควบคุมต้นทุน",
+              "name_en": "Cost Control",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            },
+            {
+              "code": "C-11",
+              "name_th": "เทคนิคการลดต้นทุน",
+              "name_en": "Cost Reduction",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            },
+            {
+              "code": "C-12",
+              "name_th": "100 กลยุทธ์ลดต้นทุนในโรงงาน",
+              "name_en": "Cost Reduction",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            },
+            {
+              "code": "C-13",
+              "name_th": "สารพันเทคนิคมุ่งสู่การผลิตที่ปราศจากต้นทุน ด้วย \"เทคนิคโละกรรมวิธีการผลิตเพื่อลดต้นทุน\"",
+              "name_en": "Techniques Toward Zero-Cost Production",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            },
+            {
+              "code": "C-14",
+              "name_th": "การขจัดต้นทุนแฝงเร้นในที่ทำงาน Hidden Cost Reduction at work",
+              "name_en": "Eliminating Hidden Costs at Work",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            },
+            {
+              "code": "C-15",
+              "name_th": "วิเคราะห์ต้นทุน เพื่อสร้างกำไร",
+              "name_en": "Cost Analysis for Profit Generation",
+              "days": 7.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            },
+            {
+              "code": "C-16",
+              "name_th": "กลยุทธ์ลดต้นทุนเพิ่มกำไรด้วยการปรับปรุงสมรรถนะกระบวนการผลิต",
+              "name_en": "Strategies to Reduce Costs and Increase Profit through Process Improvement",
+              "days": 4.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            },
+            {
+              "code": "C-17",
+              "name_th": "การปรับปรุงงานและเพิ่มผลผลิตด้วยเทคนิควิศวกรรมอุตสาหการ",
+              "name_en": "Industrial engineering techniques",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            },
+            {
+              "code": "C-18",
+              "name_th": "การปรับปรุงและพัฒนางานด้วยกิจกรรม 5ส",
+              "name_en": "5S activity",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            },
+            {
+              "code": "C-19",
+              "name_th": "การดำเนินกิจกรรมกลุ่มควบคุมคุณภาพในองค์กร",
+              "name_en": "QCC activity",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            },
+            {
+              "code": "C-20",
+              "name_th": "การบริหารจัดการสายธารคุณค่า",
+              "name_en": "Value stream management",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Cost Reduction, MUDA, Waste, Lean, Value Engineering",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 32,
+          "name": "Maintenance (TPM)",
+          "count": 19,
+          "courses": [
+            {
+              "code": "MT-01",
+              "name_th": "การบำรุงรักษาทวีผลที่ทุกคนมีส่วนร่วม",
+              "name_en": "Total Productive Maintenance; TPM",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "TPM, Preventive Maintenance, Predictive Maintenance, OEE",
+              "status": "Active"
+            },
+            {
+              "code": "MT-02",
+              "name_th": "การบำรุงรักษาทวีผล “การบำรุงรักษาด้วยตัวเอง”",
+              "name_en": "Autonomous Maintenance",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "TPM, Preventive Maintenance, Predictive Maintenance, OEE",
+              "status": "Active"
+            },
+            {
+              "code": "MT-03",
+              "name_th": "การวิเคราะห์ Why Why",
+              "name_en": "Why Why Analysis",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "TPM, Preventive Maintenance, Predictive Maintenance, OEE",
+              "status": "Active"
+            },
+            {
+              "code": "MT-04",
+              "name_th": "ระบบบำรุงรักษาด้วยวิธี RAM",
+              "name_en": "RAM; Reliability - Availability - Maintainability",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "TPM, Preventive Maintenance, Predictive Maintenance, OEE",
+              "status": "Active"
+            },
+            {
+              "code": "MT-05",
+              "name_th": "การวิเคราะห์และประสิทธิภาพโดยรวมของเครื่องจักร",
+              "name_en": "OEE; Overall Equipment Efficiency",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "TPM, Preventive Maintenance, Predictive Maintenance, OEE",
+              "status": "Active"
+            },
+            {
+              "code": "MT-06",
+              "name_th": "TPM - การปรับปรุงเพื่อลดการสูญเสีย;Focus Improvement",
+              "name_en": "TPM – Focused Improvement (Kobetsu Kaizen)",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "TPM, Preventive Maintenance, Predictive Maintenance, OEE",
+              "status": "Active"
+            },
+            {
+              "code": "MT-07",
+              "name_th": "TPM - การบำรุงรักษาด้วยตนเอง; Autonomous Maintenance",
+              "name_en": "TPM – Autonomous Maintenance (Jishu Hozen)",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "TPM, Preventive Maintenance, Predictive Maintenance, OEE",
+              "status": "Active"
+            },
+            {
+              "code": "MT-08",
+              "name_th": "TPM - การบำรุงรักษาตามแบบแผน; Planned Maintenance",
+              "name_en": "TPM – Planned Maintenance (Keikaku Hozen)",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "TPM, Preventive Maintenance, Predictive Maintenance, OEE",
+              "status": "Active"
+            },
+            {
+              "code": "MT-09",
+              "name_th": "TPM - ฝึกอบรมเพิ่มทักษะเดินเครื่อง/บำรุงรักษา; Education / Training",
+              "name_en": "TPM – Skills Training for Operation and Maintenance (Kouiku Kunren)",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "TPM, Preventive Maintenance, Predictive Maintenance, OEE",
+              "status": "Active"
+            },
+            {
+              "code": "MT-10",
+              "name_th": "TPM - การจัดการเครื่องจักรใหม่; Early Management",
+              "name_en": "TPM – Early Equipment Management (MP Design)",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "TPM, Preventive Maintenance, Predictive Maintenance, OEE",
+              "status": "Active"
+            },
+            {
+              "code": "MT-11",
+              "name_th": "TPM - การบำรุงรักษาเชิงคุณภาพ; Quality Maintenance",
+              "name_en": "TPM – Quality Maintenance (Hinshitsu Hozen)",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "TPM, Preventive Maintenance, Predictive Maintenance, OEE",
+              "status": "Active"
+            },
+            {
+              "code": "MT-12",
+              "name_th": "TPM - การปรับปรุงสำนักงาน; Office Improvement",
+              "name_en": "TPM – Office Improvement (Jimu Kansetsu)",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "TPM, Preventive Maintenance, Predictive Maintenance, OEE",
+              "status": "Active"
+            },
+            {
+              "code": "MT-13",
+              "name_th": "TPM - การจัดการด้านความปลอดภัย; Safety / Environment",
+              "name_en": "TPM – Safety and Environment Management (Anzen Kankyou)",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "TPM, Preventive Maintenance, Predictive Maintenance, OEE",
+              "status": "Active"
+            },
+            {
+              "code": "MT-14",
+              "name_th": "การวิเคราะห์ Why-Why และ PM Analysis สำหรับ TPM",
+              "name_en": "Why-Why & PM Analysis for TPM",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "TPM, Preventive Maintenance, Predictive Maintenance, OEE",
+              "status": "Active"
+            },
+            {
+              "code": "MT-15",
+              "name_th": "การบำรุงรักษาเชิงป้องกัน",
+              "name_en": "Preventive Maintenance",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "TPM, Preventive Maintenance, Predictive Maintenance, OEE",
+              "status": "Active"
+            },
+            {
+              "code": "MT-16",
+              "name_th": "TPM - การบำรุงรักษาระบบส่งกำลังและแบริ่ง",
+              "name_en": "TPM – Power Transmission and Bearing Maintenance",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "TPM, Preventive Maintenance, Predictive Maintenance, OEE",
+              "status": "Active"
+            },
+            {
+              "code": "MT-17",
+              "name_th": "TPM - เทคนิคการบำรุงรักษามอเตอร์ไฟฟ้า",
+              "name_en": "TPM – Electric Motor Maintenance Techniques",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "TPM, Preventive Maintenance, Predictive Maintenance, OEE",
+              "status": "Active"
+            },
+            {
+              "code": "MT-18",
+              "name_th": "PdM Technique  เทคนิคการบำรุงรักษาเชิงพยากรณ์",
+              "name_en": "PdM Technique: Predictive Maintenance",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "TPM, Preventive Maintenance, Predictive Maintenance, OEE",
+              "status": "Active"
+            },
+            {
+              "code": "MT-19",
+              "name_th": "Machine Monitoring System with AI – ระบบการตรวจสอบการเสื่อมของเครื่องจักรอัตโนมัติด้วยปัญญาประดิษฐ์",
+              "name_en": "Machine Monitoring System with AI – Automated Machine Degradation Detection",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "TPM, Preventive Maintenance, Predictive Maintenance, OEE",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 33,
+          "name": "Delivery & JIT",
+          "count": 7,
+          "courses": [
+            {
+              "code": "D-01",
+              "name_th": "ระบบการผลิตแบบทันเวลา",
+              "name_en": "JIT; Just in Time",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "JIT, Lean, TPS, Inventory, Delivery Management",
+              "status": "Active"
+            },
+            {
+              "code": "D-02",
+              "name_th": "ออกแบบระบบการผลิตแบบ Lean Manufacturing System เพื่อลดต้นทุน",
+              "name_en": "Lean Manufacturing System Design and Implementation for Cost Reduction",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "JIT, Lean, TPS, Inventory, Delivery Management",
+              "status": "Active"
+            },
+            {
+              "code": "D-03",
+              "name_th": "การประยุกต์ใช้ Just in Time ในสำนักงาน",
+              "name_en": "Just-in-Time Application in the Office",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "JIT, Lean, TPS, Inventory, Delivery Management",
+              "status": "Active"
+            },
+            {
+              "code": "D-04",
+              "name_th": "ระบบการผลิตแบบโตโยต้า",
+              "name_en": "Toyota Production System: TPS",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "JIT, Lean, TPS, Inventory, Delivery Management",
+              "status": "Active"
+            },
+            {
+              "code": "D-05",
+              "name_th": "ระบบการผลิตแบบโตโยต้า ภาคปฏิบัติ",
+              "name_en": "Toyota Production System Implementation: TPS",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "JIT, Lean, TPS, Inventory, Delivery Management",
+              "status": "Active"
+            },
+            {
+              "code": "D-06",
+              "name_th": "การบริหารพัสดุและสินค้าคงคลัง",
+              "name_en": "Inventory Control",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "JIT, Lean, TPS, Inventory, Delivery Management",
+              "status": "Active"
+            },
+            {
+              "code": "D-07",
+              "name_th": "การบริหารการส่งมอบ",
+              "name_en": "Delivery Management",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "JIT, Lean, TPS, Inventory, Delivery Management",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 34,
+          "name": "Safety",
+          "count": 8,
+          "courses": [
+            {
+              "code": "S-01",
+              "name_th": "การวิเคราะห์งานเพื่อความปลอดภัย",
+              "name_en": "Job Safety Analysis",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Safety, KYT, BBS, Chemical Safety, Electrical Safety",
+              "status": "Active"
+            },
+            {
+              "code": "S-02",
+              "name_th": "ฝึกหยั่งรู้อันตราย",
+              "name_en": "KYT; Kiken Yochi Training",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Safety, KYT, BBS, Chemical Safety, Electrical Safety",
+              "status": "Active"
+            },
+            {
+              "code": "S-03",
+              "name_th": "กิจกรรมความปลอดภัยโตโยต้า CCCF",
+              "name_en": "Toyota Safety Activity: CCCF, CCCA",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Safety, KYT, BBS, Chemical Safety, Electrical Safety",
+              "status": "Active"
+            },
+            {
+              "code": "S-04",
+              "name_th": "ความปลอดภัยในงานไฟฟ้า",
+              "name_en": "Electrical Safety",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Safety, KYT, BBS, Chemical Safety, Electrical Safety",
+              "status": "Active"
+            },
+            {
+              "code": "S-05",
+              "name_th": "การสร้างความตระหนักในตนเองเพื่อความปลอดภัยอย่างยั่งยืน Self-Awareness for Sustainable Safety",
+              "name_en": "Self-Awareness for Sustainable Safety",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Safety, KYT, BBS, Chemical Safety, Electrical Safety",
+              "status": "Active"
+            },
+            {
+              "code": "S-06",
+              "name_th": "การสอบสวนอุบัติเหตุและอุบัติการ",
+              "name_en": "Accident and incident investigations",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Safety, KYT, BBS, Chemical Safety, Electrical Safety",
+              "status": "Active"
+            },
+            {
+              "code": "S-07",
+              "name_th": "ความปลอดภัยในการทำงานกับสารเคมี และการตอบโต้กรณีเหตุฉุกเฉิน",
+              "name_en": "Chemical Safety and Emergency Response",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Safety, KYT, BBS, Chemical Safety, Electrical Safety",
+              "status": "Active"
+            },
+            {
+              "code": "S-08",
+              "name_th": "หยุดพฤติกรรมเสี่ยงในการทำงานด้วย BBS",
+              "name_en": "Behavior Based Safety",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Safety, KYT, BBS, Chemical Safety, Electrical Safety",
+              "status": "Active"
+            }
+          ]
+        }
+      ],
+      "total": 135
+    },
+    {
+      "group": "HR Courses",
+      "categories": [
+        {
+          "id": 35,
+          "name": "Leadership & Supervision",
+          "count": 16,
+          "courses": [
+            {
+              "code": "LA-01",
+              "name_th": "ภาวะผู้นำและการเป็นหัวหน้างานที่ดี",
+              "name_en": "Leadership and Being a Good Supervisor",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Leadership, Supervisor, Team, Communication, Management",
+              "status": "Active"
+            },
+            {
+              "code": "LA-02",
+              "name_th": "การปรับปรุงวิธีการทำงาน กระบวนการแก้ปัญหาและตัดสินใจ",
+              "name_en": "Interaction Management",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Leadership, Supervisor, Team, Communication, Management",
+              "status": "Active"
+            },
+            {
+              "code": "LA-03",
+              "name_th": "พัฒนาทีมงาน",
+              "name_en": "Team Building",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Leadership, Supervisor, Team, Communication, Management",
+              "status": "Active"
+            },
+            {
+              "code": "LA-04",
+              "name_th": "P-D-C-A กับการวางแผนงาน",
+              "name_en": "P-D-C-A for job planning",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Leadership, Supervisor, Team, Communication, Management",
+              "status": "Active"
+            },
+            {
+              "code": "LA-05",
+              "name_th": "ทักษะหัวหน้างาน",
+              "name_en": "Leadership",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Leadership, Supervisor, Team, Communication, Management",
+              "status": "Active"
+            },
+            {
+              "code": "LA-06",
+              "name_th": "People Skill ทักษะบริหาร “คน” และการจัดการปัญหาเกี่ยวกับคน",
+              "name_en": "People Skills: Managing People and Solving Workplace Issues",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Leadership, Supervisor, Team, Communication, Management",
+              "status": "Active"
+            },
+            {
+              "code": "LA-07",
+              "name_th": "พฤติกรรมของผู้นำที่มีประสิทธิผล",
+              "name_en": "Behaviors of Effective Leaders",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Leadership, Supervisor, Team, Communication, Management",
+              "status": "Active"
+            },
+            {
+              "code": "LA-08",
+              "name_th": "จิตวิทยาในการครองใจผู้ใต้บังคับบัญชา",
+              "name_en": "Psychology for Managing Subordinates",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Leadership, Supervisor, Team, Communication, Management",
+              "status": "Active"
+            },
+            {
+              "code": "LA-09",
+              "name_th": "เทคนิคการสั่งงานและติดตามงาน",
+              "name_en": "Command and follow-up technique",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Leadership, Supervisor, Team, Communication, Management",
+              "status": "Active"
+            },
+            {
+              "code": "LA-10",
+              "name_th": "เทคนิคการสอนงานและให้คำปรึกษา",
+              "name_en": "Coaching and Counseling Techniques",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Leadership, Supervisor, Team, Communication, Management",
+              "status": "Active"
+            },
+            {
+              "code": "LA-11",
+              "name_th": "การสอนงานอย่างมีประสิทธิผล",
+              "name_en": "Effective Job Instruction",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Leadership, Supervisor, Team, Communication, Management",
+              "status": "Active"
+            },
+            {
+              "code": "LA-12",
+              "name_th": "เทคนิคการนำเสนอผลงาน",
+              "name_en": "Presentation Skills",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Leadership, Supervisor, Team, Communication, Management",
+              "status": "Active"
+            },
+            {
+              "code": "LA-13",
+              "name_th": "เทคนิคการประเมินผลการปฎิบัติงาน",
+              "name_en": "Performance Appraisal Techniques",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Leadership, Supervisor, Team, Communication, Management",
+              "status": "Active"
+            },
+            {
+              "code": "LA-14",
+              "name_th": "เทคนิคการสื่อสารอย่างมีประสิทธิภาพสำหรับหัวหน้างาน",
+              "name_en": "Effective Communication for Supervisors",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Leadership, Supervisor, Team, Communication, Management",
+              "status": "Active"
+            },
+            {
+              "code": "LA-15",
+              "name_th": "เทคนิคการมอบหมายงานอย่างมีประสิทธิผลสำหรับหัวหน้างาน",
+              "name_en": "Effective Work Delegation for Supervisors",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Leadership, Supervisor, Team, Communication, Management",
+              "status": "Active"
+            },
+            {
+              "code": "LA-16",
+              "name_th": "การสื่อสารอย่างมีประสิทธิภาพด้วยหลักการ Ho Ren So",
+              "name_en": "Effective Communication with Ho Ren So Principle",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Leadership, Supervisor, Team, Communication, Management",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 36,
+          "name": "Creative Thinking & Soft Skills",
+          "count": 11,
+          "courses": [
+            {
+              "code": "CR-01",
+              "name_th": "การพัฒนาความฉลาดทางอารมณ์",
+              "name_en": "EQ; Emotional Quotient",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Creative Thinking, EQ, IQ, Motivation, Train the Trainer",
+              "status": "Active"
+            },
+            {
+              "code": "CR-02",
+              "name_th": "การพัฒนาความคิดสร้างสรรค์",
+              "name_en": "CQ: Creative Thinking",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Creative Thinking, EQ, IQ, Motivation, Train the Trainer",
+              "status": "Active"
+            },
+            {
+              "code": "CR-03",
+              "name_th": "เทคนิคการพัฒนาความฉลาด เชาว์ปัญญา",
+              "name_en": "IQ",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Creative Thinking, EQ, IQ, Motivation, Train the Trainer",
+              "status": "Active"
+            },
+            {
+              "code": "CR-04",
+              "name_th": "สร้างแรงจูงใจและจิตสำนึกในการทำงาน ด้วยวิธีการ 5-Q",
+              "name_en": "Building Motivation with the 5-Q Method",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Creative Thinking, EQ, IQ, Motivation, Train the Trainer",
+              "status": "Active"
+            },
+            {
+              "code": "CR-05",
+              "name_th": "เสริมทักษะการเป็นวิทยากรฝึกอบรมในองค์กร",
+              "name_en": "Train the Trainer",
+              "days": 3.0,
+              "target_audience": "",
+              "keywords": "Creative Thinking, EQ, IQ, Motivation, Train the Trainer",
+              "status": "Active"
+            },
+            {
+              "code": "CR-06",
+              "name_th": "การสื่อสารอย่างมีประสิทธิผล",
+              "name_en": "Effectiveness Communication",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Creative Thinking, EQ, IQ, Motivation, Train the Trainer",
+              "status": "Active"
+            },
+            {
+              "code": "CR-07",
+              "name_th": "การวางแผนงาน",
+              "name_en": "Job Planning",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Creative Thinking, EQ, IQ, Motivation, Train the Trainer",
+              "status": "Active"
+            },
+            {
+              "code": "CR-08",
+              "name_th": "สร้างจิตสำนึกด้านคุณภาพและพัฒนาความคิดสร้างสรรค์",
+              "name_en": "Quality Awareness and Creative Thinking",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Creative Thinking, EQ, IQ, Motivation, Train the Trainer",
+              "status": "Active"
+            },
+            {
+              "code": "CR-09",
+              "name_th": "เทคนิคการสร้างความคิดเชิงบวกเพื่อความสำเร็จในงาน",
+              "name_en": "Positive thinking for success at work",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Creative Thinking, EQ, IQ, Motivation, Train the Trainer",
+              "status": "Active"
+            },
+            {
+              "code": "CR-10",
+              "name_th": "การพัฒนาศักยภาพมนุษย์ให้มีประสิทธิภาพ",
+              "name_en": "Human Potential Development",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Creative Thinking, EQ, IQ, Motivation, Train the Trainer",
+              "status": "Active"
+            },
+            {
+              "code": "CR-11",
+              "name_th": "เทคนิคการพัฒนาทักษะการสื่อสารเพื่อการบริหารอารมณ์",
+              "name_en": "Communication Skills for Emotional Management",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Creative Thinking, EQ, IQ, Motivation, Train the Trainer",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 37,
+          "name": "Team Development",
+          "count": 8,
+          "courses": [
+            {
+              "code": "Team-01",
+              "name_th": "เกมส์เพื่อการฝึกอบรม",
+              "name_en": "Training Games",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Team Building, Teamwork, Communication, Walk Rally",
+              "status": "Active"
+            },
+            {
+              "code": "Team-02",
+              "name_th": "พัฒนาทีมงานด้วยกิจกรรม Walk Rally",
+              "name_en": "Team Development with Walk Rally",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Team Building, Teamwork, Communication, Walk Rally",
+              "status": "Active"
+            },
+            {
+              "code": "Team-03",
+              "name_th": "การสื่อสารอย่างมีประสิทธิภาพ",
+              "name_en": "Effective Communication",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Team Building, Teamwork, Communication, Walk Rally",
+              "status": "Active"
+            },
+            {
+              "code": "Team-04",
+              "name_th": "พัฒนาทีมงาน; Team Building",
+              "name_en": "Team Building",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Team Building, Teamwork, Communication, Walk Rally",
+              "status": "Active"
+            },
+            {
+              "code": "Team-05",
+              "name_th": "การทำงานเป็นทีมอย่างมีประสิทธิภาพ",
+              "name_en": "Effective Teamwork",
+              "days": 2.0,
+              "target_audience": "",
+              "keywords": "Team Building, Teamwork, Communication, Walk Rally",
+              "status": "Active"
+            },
+            {
+              "code": "Team-06",
+              "name_th": "การสร้างแรงจูงใจเพื่อการทำงานที่เป็นสุขและสัมฤทธิ์ผล",
+              "name_en": "Building Motivation for Happy and Productive Work",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Team Building, Teamwork, Communication, Walk Rally",
+              "status": "Active"
+            },
+            {
+              "code": "Team-07",
+              "name_th": "การสื่อสารในองค์กร",
+              "name_en": "Organizational Communication",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Team Building, Teamwork, Communication, Walk Rally",
+              "status": "Active"
+            },
+            {
+              "code": "Team-08",
+              "name_th": "Mgt การพัฒนาศักยภาพผู้นำและการทำงานเป็นทีม",
+              "name_en": "Leadership and Teamwork Capacity Development",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Team Building, Teamwork, Communication, Walk Rally",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "id": 38,
+          "name": "HR Specialist Skills",
+          "count": 5,
+          "courses": [
+            {
+              "code": "S-HR-01",
+              "name_th": "บริการที่ประทับใจ",
+              "name_en": "Service mind",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Service Mind, Purchasing, Business Ethics, Knowledge Management",
+              "status": "Active"
+            },
+            {
+              "code": "S-HR-02",
+              "name_th": "การบริหารงานจัดซื้อ",
+              "name_en": "Purchasing Management Technique",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Service Mind, Purchasing, Business Ethics, Knowledge Management",
+              "status": "Active"
+            },
+            {
+              "code": "S-HR-03",
+              "name_th": "จรรยาบรรณในการดำเนินธุรกิจ",
+              "name_en": "Business Code of Conduct",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Service Mind, Purchasing, Business Ethics, Knowledge Management",
+              "status": "Active"
+            },
+            {
+              "code": "S-HR-04",
+              "name_th": "การจัดการความรู้",
+              "name_en": "KM: Knowledge Management",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Service Mind, Purchasing, Business Ethics, Knowledge Management",
+              "status": "Active"
+            },
+            {
+              "code": "S-HR-05",
+              "name_th": "แก้ปัญหา วิกฤตเศรษฐกิจ ด้วยชีวิตพอเพียง (แก้ปัญหา หนี้บัตรเครดิต, ติดพนัน, ลักขโมย,.. ฯลฯ)",
+              "name_en": "Solving Financial Crisis with Sufficiency Economy",
+              "days": 1.0,
+              "target_audience": "",
+              "keywords": "Service Mind, Purchasing, Business Ethics, Knowledge Management",
+              "status": "Active"
+            }
+          ]
+        }
+      ],
+      "total": 40
+    }
+  ],
+  "stats": {
+    "total_courses": 383,
+    "total_categories": 38,
+    "total_groups": 4
+  }
+}
