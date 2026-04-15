@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TMIC — หลักสูตรและโครงการแนะนำ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&family=Prompt:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0A1628;--navy2:#112240;--blue:#1565C0;--sky:#1E88E5;
+  --gold:#C8960C;--gold-light:#F5E6B3;--cream:#FAFAF7;--white:#FFFFFF;
+  --border:#E2E8F0;--text:#1A202C;--muted:#64748B;--light:#F8FAFC;
+  --radius:10px;
+  --shadow:0 2px 12px rgba(10,22,40,.08),0 1px 3px rgba(10,22,40,.05);
+  --shadow-lg:0 8px 32px rgba(10,22,40,.12);
+}
+html{scroll-behavior:smooth;font-size:15px}
+body{font-family:'Sarabun',sans-serif;background:var(--cream);color:var(--text);line-height:1.7;overflow-x:hidden}
+body::before{
+  content:'';position:fixed;inset:0;
+  background-image:linear-gradient(rgba(21,101,192,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(21,101,192,.03) 1px,transparent 1px);
+  background-size:40px 40px;pointer-events:none;z-index:0;
+}
+
+/* ── HERO ── */
+.hero{position:relative;background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 50%,#0D3060 100%);color:#fff;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 80% 50%,rgba(30,136,229,.15) 0%,transparent 60%),radial-gradient(ellipse 40% 60% at 20% 80%,rgba(200,150,12,.08) 0%,transparent 50%)}
+.hero-circuit{position:absolute;inset:0;opacity:.06;background-image:linear-gradient(rgba(255,255,255,.8) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.8) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.3) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.3) 1px,transparent 1px);background-size:80px 80px,80px 80px,20px 20px,20px 20px}
+.hero-inner{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:52px 32px 48px;display:flex;align-items:center;gap:40px}
+.hero-logo-wrap{width:120px;height:120px;border-radius:50%;overflow:hidden;flex-shrink:0}
+.hero-logo{width:120px;height:120px;border-radius:50%;object-fit:cover;display:block}
+.hero-text{flex:1}
+.hero-eyebrow{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(200,150,12,.9);margin-bottom:10px}
+.hero-title{font-family:'Prompt',sans-serif;font-size:clamp(22px,3.5vw,36px);font-weight:800;line-height:1.2;margin-bottom:10px}
+.hero-title span{background:linear-gradient(90deg,#64B5F6,#81D4FA,#B3E5FC);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-sub{font-size:15px;color:rgba(255,255,255,.7);max-width:520px;margin-bottom:24px}
+
+/* ── NAV PILLS (หน้าต่างๆ) ── */
+.page-nav{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+.page-nav-pill{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.08em;padding:7px 16px;border-radius:20px;text-decoration:none;transition:all .2s;white-space:nowrap}
+.page-nav-pill.active{background:var(--gold);color:var(--navy);font-weight:700;box-shadow:0 2px 10px rgba(200,150,12,.4)}
+.page-nav-pill:not(.active){background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.75)}
+.page-nav-pill:not(.active):hover{background:rgba(255,255,255,.16);color:#fff}
+
+/* ── CONTACT STRIP ── */
+.contact-strip{background:linear-gradient(90deg,#1A3A6B,#1565C0,#1A3A6B);border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08)}
+.contact-inner{max-width:1200px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.contact-label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.15em;color:rgba(255,255,255,.5);text-transform:uppercase;margin-right:4px}
+.contact-items{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.contact-item{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-size:14px;transition:color .15s}
+.contact-item:hover{color:var(--gold-light)}
+.contact-item svg{opacity:.7;flex-shrink:0}
+.contact-cta{background:var(--gold);color:var(--navy);font-family:'Prompt',sans-serif;font-weight:700;font-size:12px;padding:8px 20px;border-radius:20px;text-decoration:none;letter-spacing:.04em;white-space:nowrap;transition:all .15s;box-shadow:0 2px 8px rgba(200,150,12,.4)}
+.contact-cta:hover{background:#E8A800;transform:translateY(-1px)}
+
+/* ── MAIN ── */
+.main{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:48px 32px 80px}
+
+/* ── FILTER BAR ── */
+.filter-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:36px;padding:16px 20px;background:var(--white);border-radius:14px;border:1px solid var(--border);box-shadow:var(--shadow)}
+.filter-label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-right:4px;flex-shrink:0}
+.filter-btn{font-family:'Sarabun',sans-serif;font-size:13px;font-weight:600;padding:6px 16px;border-radius:20px;border:1.5px solid var(--border);background:var(--light);color:var(--muted);cursor:pointer;transition:all .15s;white-space:nowrap}
+.filter-btn:hover{border-color:var(--sky);color:var(--blue)}
+.filter-btn.active{background:var(--navy);color:#fff;border-color:var(--navy);box-shadow:0 3px 10px rgba(10,22,40,.2)}
+
+/* ── FEATURED CARD (top spotlight) ── */
+.featured-wrap{margin-bottom:48px;animation:fadeUp .5s ease both}
+.featured-eyebrow{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.featured-eyebrow::before{content:'';width:28px;height:2px;background:linear-gradient(90deg,var(--gold),transparent)}
+.featured-card{
+  display:grid;grid-template-columns:340px 1fr;
+  background:var(--white);border-radius:20px;overflow:hidden;
+  border:1px solid var(--border);box-shadow:var(--shadow-lg);
+  position:relative;
+}
+.featured-badge{
+  position:absolute;top:20px;left:20px;z-index:10;
+  font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;font-weight:700;
+  background:var(--gold);color:var(--navy);padding:4px 14px;border-radius:20px;
+  box-shadow:0 2px 8px rgba(200,150,12,.4);
+}
+.featured-img-wrap{
+  position:relative;overflow:hidden;background:#f1f5f9;
+  display:flex;align-items:center;justify-content:center;
+  min-height:360px;
+}
+.featured-img-wrap img{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform .5s ease;display:block;
+}
+.featured-card:hover .featured-img-wrap img{transform:scale(1.03)}
+.featured-img-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(to right, rgba(10,22,40,0) 60%, rgba(10,22,40,0.04) 100%);
+  pointer-events:none;
+}
+.featured-info{padding:44px 48px;display:flex;flex-direction:column;justify-content:center;gap:18px;border-left:1px solid var(--border)}
+.featured-tag{display:inline-flex;align-items:center;gap:6px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);background:#EFF6FF;border:1px solid #BFDBFE;padding:4px 12px;border-radius:20px;width:fit-content}
+.featured-name{font-family:'Prompt',sans-serif;font-size:clamp(18px,2.2vw,26px);font-weight:800;line-height:1.25;color:var(--navy)}
+.featured-desc{font-size:14px;color:var(--muted);line-height:1.8;max-width:480px}
+.featured-highlights{list-style:none;display:flex;flex-direction:column;gap:8px}
+.featured-highlights li{display:flex;align-items:flex-start;gap:10px;font-size:13.5px;color:var(--text)}
+.featured-highlights li::before{content:'✓';color:var(--blue);font-weight:700;flex-shrink:0;margin-top:2px}
+.featured-free{
+  display:inline-flex;align-items:center;gap:8px;
+  background:linear-gradient(135deg,#FEF9EC,#FFF8DC);
+  border:1.5px solid rgba(200,150,12,.35);
+  border-radius:10px;padding:10px 16px;font-size:13px;color:#7A5C00;font-weight:600;
+}
+.featured-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn-primary{background:linear-gradient(135deg,var(--blue),var(--sky));color:#fff;font-family:'Prompt',sans-serif;font-weight:700;font-size:13px;padding:12px 28px;border-radius:8px;border:none;cursor:pointer;text-decoration:none;letter-spacing:.04em;transition:all .2s;box-shadow:0 4px 14px rgba(21,101,192,.3);display:inline-flex;align-items:center;gap:8px}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(21,101,192,.4);color:#fff}
+.btn-outline{background:transparent;color:var(--blue);font-family:'Sarabun',sans-serif;font-weight:600;font-size:13px;padding:12px 24px;border-radius:8px;border:1.5px solid var(--blue);cursor:pointer;text-decoration:none;transition:all .2s;display:inline-flex;align-items:center;gap:8px}
+.btn-outline:hover{background:#EFF6FF;color:var(--blue)}
+
+/* ── SECTION HEADING ── */
+.sec-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}
+.sec-title{font-family:'Prompt',sans-serif;font-size:18px;font-weight:700;color:var(--navy);display:flex;align-items:center;gap:10px}
+.sec-title::before{content:'';width:4px;height:22px;background:linear-gradient(to bottom,var(--sky),var(--blue));border-radius:2px;flex-shrink:0}
+.sec-count{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--muted);background:var(--light);padding:3px 10px;border-radius:10px;border:1px solid var(--border)}
+
+/* ── CARDS GRID ── */
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:22px;margin-bottom:56px}
+
+.card{
+  background:var(--white);border-radius:16px;overflow:hidden;
+  border:1px solid var(--border);box-shadow:var(--shadow);
+  cursor:pointer;transition:all .25s;
+  display:flex;flex-direction:column;
+  animation:fadeUp .4s ease both;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:rgba(21,101,192,.2)}
+.card:nth-child(1){animation-delay:.05s}.card:nth-child(2){animation-delay:.1s}
+.card:nth-child(3){animation-delay:.15s}.card:nth-child(4){animation-delay:.2s}
+.card:nth-child(5){animation-delay:.25s}.card:nth-child(6){animation-delay:.3s}
+.card:nth-child(7){animation-delay:.35s}.card:nth-child(8){animation-delay:.4s}
+.card:nth-child(9){animation-delay:.45s}.card:nth-child(10){animation-delay:.5s}
+.card:nth-child(11){animation-delay:.55s}.card:nth-child(12){animation-delay:.6s}
+
+.card-img-wrap{
+  height:210px;overflow:hidden;background:#f1f5f9;
+  position:relative;flex-shrink:0;
+}
+.card-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;display:block}
+.card:hover .card-img-wrap img{transform:scale(1.06)}
+.card-img-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(10,22,40,.55) 0%,transparent 50%);
+  opacity:0;transition:opacity .25s;
+}
+.card:hover .card-img-overlay{opacity:1}
+.card-zoom-btn{
+  position:absolute;bottom:12px;left:50%;transform:translateX(-50%) translateY(10px);
+  background:rgba(255,255,255,.95);color:var(--navy);
+  font-family:'Sarabun',sans-serif;font-weight:700;font-size:12px;
+  padding:7px 20px;border-radius:20px;white-space:nowrap;
+  opacity:0;transition:all .25s;box-shadow:0 4px 12px rgba(0,0,0,.2);
+}
+.card:hover .card-zoom-btn{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* Badges on cards */
+.card-badge{
+  position:absolute;top:12px;left:12px;z-index:2;
+  font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.08em;font-weight:700;
+  padding:3px 10px;border-radius:10px;
+}
+.badge-gov{background:#166534;color:#D1FAE5}
+.badge-hot{background:#DC2626;color:#fff}
+.badge-new{background:var(--blue);color:#fff}
+.badge-free{background:#065F46;color:#A7F3D0}
+.badge-premium{background:var(--navy);color:var(--gold-light)}
+.badge-device{background:#7C3AED;color:#EDE9FE}
+.badge-date{background:#D97706;color:#FEF3C7}
+.badge-asia{background:#0F766E;color:#CCFBF1}
+
+.card-body{padding:18px 20px;flex:1;display:flex;flex-direction:column;gap:10px}
+.card-tag{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.card-title{font-family:'Prompt',sans-serif;font-size:14px;font-weight:700;color:var(--navy);line-height:1.45;flex:1}
+.card-highlights{list-style:none;display:flex;flex-direction:column;gap:4px}
+.card-highlights li{font-size:12.5px;color:var(--muted);display:flex;gap:7px;align-items:flex-start;line-height:1.5}
+.card-highlights li::before{content:'·';color:var(--sky);font-weight:900;flex-shrink:0}
+.card-free{
+  font-size:12px;font-weight:600;color:#7A5C00;
+  background:#FEF9EC;border:1px solid rgba(200,150,12,.25);
+  border-radius:6px;padding:6px 10px;
+}
+.card-footer{display:flex;align-items:center;justify-content:space-between;padding-top:10px;border-top:1px solid var(--border)}
+.card-cat{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--muted)}
+.card-arrow{
+  width:30px;height:30px;border-radius:50%;background:var(--light);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--muted);transition:all .2s;border:1px solid var(--border);flex-shrink:0;
+}
+.card:hover .card-arrow{background:var(--blue);color:#fff;border-color:var(--blue);transform:translateX(2px)}
+
+/* ── CONTACT SECTION ── */
+.contact-section{background:linear-gradient(135deg,var(--navy),var(--navy2));border-radius:20px;padding:48px 40px;text-align:center;color:#fff;margin-top:8px;position:relative;overflow:hidden}
+.contact-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 80% at 50% 50%,rgba(30,136,229,.12) 0%,transparent 70%)}
+.contact-section h3{font-family:'Prompt',sans-serif;font-size:clamp(18px,2.5vw,26px);font-weight:700;margin-bottom:8px;position:relative}
+.contact-section p{font-size:15px;color:rgba(255,255,255,.7);margin-bottom:32px;position:relative}
+.contact-cards{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;position:relative}
+.contact-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:20px 28px;backdrop-filter:blur(8px);display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff;transition:all .2s;min-width:200px}
+.contact-card:hover{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.3);transform:translateY(-2px);color:#fff}
+.contact-card-icon{width:44px;height:44px;border-radius:10px;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.contact-card-label{font-size:11px;color:rgba(255,255,255,.5);margin-bottom:2px}
+.contact-card-value{font-size:14px;font-weight:600}
+
+/* ── FOOTER ── */
+footer{background:var(--navy);color:rgba(255,255,255,.4);text-align:center;padding:20px;font-size:12px;font-family:'IBM Plex Mono',monospace}
+
+/* ── LIGHTBOX ── */
+.lightbox{
+  position:fixed;inset:0;background:rgba(5,12,28,.92);z-index:9999;
+  display:none;align-items:center;justify-content:center;
+  backdrop-filter:blur(12px);padding:20px;
+}
+.lightbox.open{display:flex;animation:fadeIn .2s ease}
+.lightbox-inner{
+  background:var(--white);border-radius:20px;
+  max-width:680px;width:100%;max-height:92vh;
+  overflow-y:auto;box-shadow:0 40px 80px rgba(0,0,0,.5);
+  position:relative;
+}
+.lightbox-close{
+  position:sticky;top:0;left:100%;z-index:10;float:right;
+  background:rgba(10,22,40,.7);border:none;color:#fff;
+  width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:18px;
+  display:flex;align-items:center;justify-content:center;
+  margin:12px 12px 0 0;transition:background .2s;
+}
+.lightbox-close:hover{background:var(--navy)}
+.lightbox-img{width:100%;height:auto;display:block;border-radius:0 0 20px 20px}
+.lightbox-header{padding:24px 28px 16px;clear:both}
+.lightbox-tag{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
+.lightbox-title{font-family:'Prompt',sans-serif;font-size:20px;font-weight:800;color:var(--navy);margin-bottom:6px}
+.lightbox-subtitle{font-size:14px;color:var(--muted);margin-bottom:16px}
+.lightbox-actions{display:flex;gap:10px;flex-wrap:wrap}
+
+/* ── HIDDEN ── */
+.hidden{display:none!important}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+
+@media(max-width:900px){
+  .featured-card{grid-template-columns:1fr}
+  .featured-img-wrap{min-height:260px}
+  .featured-info{padding:28px 28px}
+}
+@media(max-width:768px){
+  .hero-inner{flex-direction:column;text-align:center;padding:36px 20px;gap:24px}
+  .page-nav{justify-content:center}
+  .contact-inner{justify-content:center;text-align:center}
+  .contact-items{justify-content:center}
+  .main{padding:32px 16px 60px}
+  .contact-section{padding:32px 20px}
+  .filter-bar{padding:12px 14px}
+}
+@media(max-width:480px){
+  .cards-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- ── HERO ── -->
+<header class="hero">
+  <div class="hero-circuit"></div>
+  <div class="hero-inner">
+    <div class="hero-logo-wrap">
+      <img src="TMIC-Logo-circle.png" alt="TMIC Logo" class="hero-logo"
+           onerror="this.style.display='none'">
+    </div>
+    <div class="hero-text">
+      <div class="hero-eyebrow">Trade Master International Co., Ltd.</div>
+      <h1 class="hero-title">
+        หลักสูตรและโครงการ<br>
+        <span>แนะนำพิเศษ</span>
+      </h1>
+      <p class="hero-sub">โซลูชันการฝึกอบรมและเทคโนโลยีระดับมืออาชีพ คัดสรรมาเพื่อองค์กรอุตสาหกรรมยุคใหม่</p>
+      <!-- Page Navigation -->
+      <div class="page-nav">
+        <a href="index.html" class="page-nav-pill">📚 หลักสูตรทั้งหมด</a>
+        <a href="featured.html" class="page-nav-pill active">⭐ แนะนำพิเศษ</a>
+        <a href="smart_factory.html" class="page-nav-pill">🏭 Smart Factory</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ── CONTACT STRIP ── -->
+<div class="contact-strip">
+  <div class="contact-inner">
+    <div style="display:flex;align-items:center;gap:6px">
+      <span class="contact-label">ติดต่อเรา</span>
+    </div>
+    <div class="contact-items">
+      <a href="tel:0819246556" class="contact-item">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 9.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        081 924 6556
+      </a>
+      <a href="https://line.me/ti/p/~@430awvsz" target="_blank" class="contact-item">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+        Line: @430awvsz
+      </a>
+      <a href="mailto:trademasterinter@gmail.com" class="contact-item">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        trademasterinter@gmail.com
+      </a>
+    </div>
+    <a href="#contact" class="contact-cta">สอบถามโครงการ</a>
+  </div>
+</div>
+
+<!-- ── MAIN ── -->
+<div class="main">
+
+  <!-- FILTER BAR -->
+  <div class="filter-bar">
+    <span class="filter-label">กรองหมวด:</span>
+    <button class="filter-btn active" data-cat="ทั้งหมด">ทั้งหมด</button>
+    <button class="filter-btn" data-cat="โครงการภาครัฐ">🏛️ โครงการภาครัฐ</button>
+    <button class="filter-btn" data-cat="AI & IoT">🤖 AI &amp; IoT</button>
+    <button class="filter-btn" data-cat="ISO / IATF">📋 ISO / IATF</button>
+    <button class="filter-btn" data-cat="OEE & Maintenance">⚙️ OEE &amp; Maintenance</button>
+    <button class="filter-btn" data-cat="Carbon & ESG">🌿 Carbon &amp; ESG</button>
+    <button class="filter-btn" data-cat="หลักสูตรอบรม">🎓 หลักสูตรอบรม</button>
+  </div>
+
+  <!-- FEATURED SPOTLIGHT -->
+  <div class="featured-wrap" id="featured-wrap">
+    <div class="featured-eyebrow">โครงการแนะนำ — Spotlight</div>
+    <div class="featured-card" id="featured-card">
+      <div class="featured-badge" id="featured-badge">🔥 แนะนำ</div>
+      <div class="featured-img-wrap">
+        <img id="featured-img" src="" alt="Featured">
+        <div class="featured-img-overlay"></div>
+      </div>
+      <div class="featured-info">
+        <div class="featured-tag" id="featured-tag"></div>
+        <h2 class="featured-name" id="featured-name"></h2>
+        <p class="featured-desc" id="featured-desc"></p>
+        <ul class="featured-highlights" id="featured-highlights"></ul>
+        <div class="featured-free" id="featured-free" style="display:none">
+          <span>🎁</span><span id="featured-free-text"></span>
+        </div>
+        <div class="featured-actions">
+          <button class="btn-primary" id="featured-view-btn" onclick="">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            ดูใบปลิวเต็ม
+          </button>
+          <a href="tel:0819246556" class="btn-outline">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 9.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            ติดต่อสอบถาม
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ALL CARDS GRID -->
+  <div class="sec-row">
+    <div class="sec-title">รายการทั้งหมด</div>
+    <div class="sec-count" id="count-label">13 รายการ</div>
+  </div>
+  <div class="cards-grid" id="cards-grid"></div>
+
+  <!-- CONTACT SECTION -->
+  <div class="contact-section" id="contact">
+    <h3>สนใจหลักสูตรหรือโครงการ?</h3>
+    <p>ทีมผู้เชี่ยวชาญพร้อมให้คำปรึกษาและออกแบบโซลูชันที่เหมาะกับองค์กรของคุณ</p>
+    <div class="contact-cards">
+      <a href="tel:0819246556" class="contact-card">
+        <div class="contact-card-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 9.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        </div>
+        <div><div class="contact-card-label">โทรศัพท์</div><div class="contact-card-value">081 924 6556</div></div>
+      </a>
+      <a href="https://line.me/ti/p/~@430awvsz" target="_blank" class="contact-card">
+        <div class="contact-card-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+        </div>
+        <div><div class="contact-card-label">Line Official</div><div class="contact-card-value">@430awvsz</div></div>
+      </a>
+      <a href="mailto:trademasterinter@gmail.com" class="contact-card">
+        <div class="contact-card-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        <div><div class="contact-card-label">Email</div><div class="contact-card-value">trademasterinter@gmail.com</div></div>
+      </a>
+    </div>
+  </div>
+
+</div><!-- /main -->
+
+<!-- ── FOOTER ── -->
+<footer>
+  © 2026 Trade Master International Co., Ltd. · Tel 081-9246556 · Line @430awvsz
+</footer>
+
+<!-- ── LIGHTBOX ── -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <div class="lightbox-inner" onclick="event.stopPropagation()">
+    <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+    <div class="lightbox-header">
+      <div class="lightbox-tag" id="lb-tag"></div>
+      <div class="lightbox-title" id="lb-title"></div>
+      <div class="lightbox-subtitle" id="lb-subtitle"></div>
+      <div class="lightbox-actions">
+        <a href="tel:0819246556" class="btn-primary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 9.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          โทรสอบถาม
+        </a>
+        <a href="https://line.me/ti/p/~@430awvsz" target="_blank" class="btn-outline">Line: @430awvsz</a>
+      </div>
+    </div>
+    <img class="lightbox-img" id="lb-img" src="" alt="">
+  </div>
+</div>
+
+<script>
+// ── Embedded data (works with file://) ──
+const FEATURED_DATA = {"meta":{"title":"หลักสูตรและโครงการแนะนำ","subtitle":"โซลูชันการฝึกอบรมและเทคโนโลยีระดับมืออาชีพ คัดสรรมาเพื่อองค์กรอุตสาหกรรมยุคใหม่","contact_phone":"081-9246556","contact_email":"trademasterinter@gmail.com","contact_line":"@430awvsz"},"featured_id":"oee-master-pro-v2","categories":["ทั้งหมด","โครงการภาครัฐ","AI & IoT","ISO / IATF","OEE & Maintenance","Carbon & ESG","หลักสูตรอบรม"],"items":[{"id":"oee-master-pro-v1","title":"OEE-Master Pro","subtitle":"เพิ่มประสิทธิภาพการผลิตด้วย OEE Real-Time","tag":"OEE · IoT · ISO 9001 · IATF 16949","badge":"🏛️ ภาครัฐ 15 กิจการ","category":"โครงการภาครัฐ","image":"brochures/OEE_Project_free.jpg","highlights":["ระบบวัด OEE แบบ Real-Time อัตโนมัติ","Dashboard หน้าจอเครื่องจักรและส่วนกลาง","ฟรี! กล่อง OEE-Master Pro 3 ชุด + Software"],"free_items":"กล่อง OEE-Master Pro 3 ชุด + ซอฟต์แวร์ + อบรมฟรี","government_quota":"15 กิจการ","color_theme":"green"},{"id":"oee-master-pro-v2","title":"OEE-Master Pro (ISO 9001:2026)","subtitle":"ยกระดับกิจการสู่ ISO 9001:2026 ด้วย OEE Automation","tag":"OEE · Real-time Dashboard · ISO 9001:2026","badge":"🔥 แนะนำ","category":"OEE & Maintenance","image":"brochures/OEE_Realtime_automation.jpg","highlights":["Real-time Dashboard วิเคราะห์ข้อมูลงาน","ลดเวลาทำงาน เพิ่มคุณภาพการผลิต","ฟรี! OEE-Master Pro box 3 ชุด + Software มูลค่า 1 แสนบาท"],"free_items":"OEE-Master Pro box 3 ชุด + Software + อบรมฟรีมูลค่า 1 แสนบาท","government_quota":null,"color_theme":"blue"},{"id":"carbon-footprint-platform","title":"Carbon Footprint Platform","subtitle":"แพลตฟอร์มบริหารจัดการคาร์บอนแบบอัตโนมัติ","tag":"ISO 14001 · Carbon · ESG · Real-Time","badge":"🏛️ ภาครัฐ 10 กิจการ","category":"Carbon & ESG","image":"brochures/Carbonfootprint.jpg","highlights":["วิเคราะห์ Carbon Footprint SCOPE 1, 2, 3","คำนวณ CO₂e อัตโนมัติด้วย Emission Factor จาก อบก.","สนับสนุนเงินทุนสูงสุด 99,000 บาท"],"free_items":"ซอฟต์แวร์ 1 บัญชี (3 ผู้ใช้) 3 เดือน + ฟรี Edge Device Software","government_quota":"10 กิจการ","color_theme":"teal"},{"id":"aiot-platform-v1","title":"AIoT Platform","subtitle":"แพลตฟอร์มสร้างแอป AIoT ง่ายๆ ไม่ต้องเขียนโค้ด","tag":"AI · IoT · ISO 9001 · IATF 16949","badge":"🏛️ ภาครัฐ 15 กิจการ","category":"โครงการภาครัฐ","image":"brochures/PM-PdM_AI.jpg","highlights":["สร้างแอปเพียง 4 ขั้นตอน ไม่ต้องเขียนโค้ด","รองรับ Anomaly Detection, Visual Inspection","อัปเดตซอฟต์แวร์แบบ OTA (Over-The-Air)"],"free_items":"คำปรึกษาจากทีมผู้เชี่ยวชาญ + ใช้แพลตฟอร์มจริง + เอกสารรับรอง","government_quota":"15 กิจการ","color_theme":"gold"},{"id":"aiot-platform-free","title":"แจกฟรี! AIoT Platform","subtitle":"เตรียมเข้าสู่มาตรฐานใหม่ ISO 9001:2026 สร้าง AI+IoT ง่ายๆ","tag":"AI · IoT · ISO 9001:2026 · ฟรี","badge":"🆓 ฟรี","category":"AI & IoT","image":"brochures/AIoT.jpg","highlights":["วิเคราะห์ข้อมูลการผลิตด้วย AI","บำรุงรักษาเชิงพยากรณ์ด้วย AI","สร้างโมเดล AI ตรวจคุณภาพด้วย Vision Camera"],"free_items":"แพลตฟอร์ม AIoT + อัปเดต OTA + คำปรึกษาจากผู้เชี่ยวชาญ","government_quota":null,"color_theme":"green"},{"id":"visual-inspection-camera","title":"Visual Inspection Camera System","subtitle":"ระบบตรวจสอบคุณภาพชิ้นงานด้วยภาพถ่าย AI","tag":"Machine Vision · AI · ISO 9001 · IATF 16949","badge":"🏛️ ภาครัฐ 15 กิจการ","category":"โครงการภาครัฐ","image":"brochures/Machine_Vision_Inspection.jpg","highlights":["ตรวจจับตำหนิ สี ขนาด รอยขีดข่วน 100%","ใช้ได้กับ CPU, Deep Learning Accelerator, Edge Computing","ฟรีโปรแกรมตลอดชีพ (1 เครื่อง) + อบรมฟรี"],"free_items":"AI-Model Support + โปรแกรมตลอดชีพ 1 เครื่อง + อบรมใช้งานฟรี","government_quota":"15 กิจการ","color_theme":"orange"},{"id":"energy-efficiency-system","title":"Energy / Efficiency System","subtitle":"ระบบวิเคราะห์ข้อมูลและแนะนำการจัดการพลังงาน","tag":"ISO 50001 · Energy · IoT · Real-Time","badge":"🏛️ ภาครัฐ 10 กิจการ","category":"โครงการภาครัฐ","image":"brochures/IoT_Energy_Saving.jpg","highlights":["ตรวจสอบการใช้พลังงานไฟฟ้า Real-time ด้วย IoT","วิเคราะห์ประสิทธิภาพ Chiller / Air Compressor","สนับสนุนเงินทุนสูงสุด 99,000 บาท"],"free_items":"ซอฟต์แวร์ Energy/Efficiency System + อุปกรณ์ CONNECT 1 ชุด + อบรม 1 ครั้ง","government_quota":"10 กิจการ","color_theme":"teal"},{"id":"fmea-ai","title":"AI-Assisted FMEA Performance","subtitle":"Boost Your FMEA Performance with AI — AIAG & VDA","tag":"FMEA · IATF 16949 · AI · Automotive","badge":"⭐ Premium","category":"ISO / IATF","image":"brochures/FMEA_AI__AIAG-VDA_.png","highlights":["AI-Assisted FMEA Software License 1 ปี","KPIV-KPOV Data Integration + NCR-based Analysis","Special Price: THB 120,000 (เฉพาะลูกค้าเก่า ลด 66%)"],"free_items":"Full FMEA-AI Software License 1 ปี + Training 4 Man-Days","government_quota":null,"color_theme":"blue"},{"id":"spc-msa-new-edition","title":"Direction to AIAG VDA SPC & MSA New Edition","subtitle":"17-18 กุมภาพันธ์ 2569 โรงแรมเอวาน่า บางนา กทม.","tag":"SPC · MSA · IATF 16949 · AIAG VDA","badge":"📅 มีวันอบรม","category":"ISO / IATF","image":"brochures/SPC_MSA_2026_new.jpg","highlights":["AIAG & VDA กำลังอัปเดต SPC/MSA ใหม่ Risk-based","Workshop: ประยุกต์ใช้จากกรณีศึกษาโรงงานจริง","ราคา 9,900 บาท/ท่าน (ยังไม่รวม VAT 7%)"],"free_items":null,"training_date":"17-18 กุมภาพันธ์ 2569","training_venue":"โรงแรมเอวาน่า บางนา กทม.","price":"9,900 บาท/ท่าน","government_quota":null,"color_theme":"dark-blue"},{"id":"iso19011-next-gen-auditor","title":"ISO 19011:2026 Next-Generation Internal Auditor","subtitle":"Risk-Based · Digital Evidence · Data-Driven Audit","tag":"ISO 19011 · Audit · Digital Factory · AI","badge":"🆕 2026","category":"ISO / IATF","image":"brochures/ISO19011_new.jpg","highlights":["Real Factory Audit Case — ISO 9001, ISO 14001, IMS","Audit Simulation Workshop เหมือน Audit จริง","AI for Auditor: Audit Checklist Template + AI วิเคราะห์ Risk"],"free_items":null,"government_quota":null,"color_theme":"dark-blue"},{"id":"oee-link-iatf","title":"OEE Link for IATF 16949","subtitle":"Digital Transformation ด้วย OEE Link — แจกฟรี! OEE Link Device 1 ชุด","tag":"OEE · IATF 16949 · ISO 9001:2026 · Digital","badge":"🎁 ฟรี Device","category":"OEE & Maintenance","image":"brochures/OEE_Link.png","highlights":["In-House Training 2 วัน เข้าใจ OEE และการคำนวณเชิงลึก","แจกฟรี! OEE Link Device มูลค่า 12,000 บาท","รองรับมาตรฐาน ISO/IATF → พร้อมสำหรับ Audit"],"free_items":"OEE Link Device มูลค่า 12,000 บาท จำนวน 1 ชุด","government_quota":null,"color_theme":"navy"},{"id":"iso9001-digital-transformation","title":"การออกแบบกระบวนการผลิตอย่างยั่งยืน ISO/DIS 9001:2025","subtitle":"ด้วย AI, IoT and ML — ที่แรกในเอเชีย","tag":"ISO 9001:2026 · AI · IoT · ML · Digital Transformation","badge":"🌏 ที่แรกในเอเชีย","category":"ISO / IATF","image":"brochures/ISO9001_digital_transforamtion.jpg","highlights":["ตัวอย่างเอกสารกว่า 20 ชุด: Context/Risk, Leadership, Planning...","รองรับ CBAM, ESG & Carbon Footprint","บรรยายโดย อ.ไรอัน ธาตุสุวรรณ (TMIC)"],"free_items":"เอกสารตัวอย่างกว่า 20 ชุด + คำแนะนำการใช้ AI-IoT, ML","government_quota":null,"color_theme":"green"},{"id":"iso9001-14001-ai-ready","title":"เตรียมความพร้อมเข้าสู่เทคโนโลยี AI ใน ISO 9001 & 14001:2026","subtitle":"โครงการสำหรับโรงงานทุกประเภทกลุ่มอุตสาหกรรมทั่วประเทศไทย","tag":"ISO 9001 · ISO 14001 · IATF 16949 · AI · Free Project","badge":"🆓 โครงการฟรี","category":"ISO / IATF","image":"brochures/ISO_9001_and_14001_Free_project.jpg","highlights":["เหมาะสำหรับโรงงานที่มีหรือกำลังดำเนินระบบ ISO 9001, 14001, IATF 16949","ทุกพื้นที่ในประเทศไทย ทุกประเภทกลุ่มอุตสาหกรรม","โรงงานยินยอมแสดงผลลัพธ์เป็นกรณีศึกษา"],"free_items":"เข้าร่วมโครงการฟรี — ผ่านการประเมินความพร้อมตามแบบสอบถาม","government_quota":null,"color_theme":"gold"}]};
+
+let ALL_ITEMS = [];
+let currentFilter = 'ทั้งหมด';
+
+const BADGE_CLASS = {
+  '🏛️ ภาครัฐ 15 กิจการ': 'badge-gov',
+  '🏛️ ภาครัฐ 10 กิจการ': 'badge-gov',
+  '🔥 แนะนำ': 'badge-hot',
+  '🆕 2026': 'badge-new',
+  '🆓 โครงการฟรี': 'badge-free',
+  '🆓 ฟรี': 'badge-free',
+  '⭐ Premium': 'badge-premium',
+  '🎁 ฟรี Device': 'badge-device',
+  '📅 มีวันอบรม': 'badge-date',
+  '🌏 ที่แรกในเอเชีย': 'badge-asia',
+};
+
+function getBadgeClass(badge) {
+  if (!badge) return 'badge-new';
+  for (const [k,v] of Object.entries(BADGE_CLASS)) {
+    if (badge.includes(k.replace(/[🏛️🔥🆕🆓⭐🎁📅🌏]/g,'').trim().split(' ')[0])) return v;
+  }
+  return 'badge-new';
+}
+
+function renderFeatured(item) {
+  document.getElementById('featured-img').src = item.image;
+  document.getElementById('featured-img').alt = item.title;
+  document.getElementById('featured-badge').textContent = item.badge || '⭐ แนะนำ';
+  document.getElementById('featured-badge').className = 'featured-badge ' + getBadgeClass(item.badge||'');
+  document.getElementById('featured-tag').textContent = item.tag;
+  document.getElementById('featured-name').textContent = item.title;
+  document.getElementById('featured-desc').textContent = item.subtitle;
+
+  const hl = document.getElementById('featured-highlights');
+  hl.innerHTML = '';
+  (item.highlights||[]).forEach(h => {
+    const li = document.createElement('li'); li.textContent = h; hl.appendChild(li);
+  });
+
+  const freeEl = document.getElementById('featured-free');
+  if (item.free_items) {
+    freeEl.style.display = 'inline-flex';
+    document.getElementById('featured-free-text').textContent = item.free_items;
+  } else { freeEl.style.display = 'none'; }
+
+  document.getElementById('featured-view-btn').onclick = () => openLightbox(item);
+}
+
+function renderCards(items) {
+  const grid = document.getElementById('cards-grid');
+  grid.innerHTML = '';
+  document.getElementById('count-label').textContent = items.length + ' รายการ';
+
+  items.forEach(item => {
+    const div = document.createElement('div');
+    div.className = 'card';
+    div.dataset.cat = item.category;
+
+    const badgeCls = getBadgeClass(item.badge||'');
+    const highlights = (item.highlights||[]).slice(0,3).map(h =>
+      `<li>${h}</li>`).join('');
+    const freeHtml = item.free_items
+      ? `<div class="card-free">🎁 ${item.free_items}</div>` : '';
+    const dateHtml = item.training_date
+      ? `<div class="card-free">📅 ${item.training_date}</div>` : '';
+
+    div.innerHTML = `
+      <div class="card-img-wrap">
+        <img src="${item.image}" alt="${item.title}" loading="lazy"
+             onerror="this.parentElement.style.background='#e2e8f0';this.style.display='none'">
+        <div class="card-img-overlay"></div>
+        <span class="card-badge ${badgeCls}">${item.badge||''}</span>
+        <div class="card-zoom-btn">🔍 ดูใบปลิว</div>
+      </div>
+      <div class="card-body">
+        <div class="card-tag">${item.tag}</div>
+        <div class="card-title">${item.title}</div>
+        <ul class="card-highlights">${highlights}</ul>
+        ${freeHtml}${dateHtml}
+        <div class="card-footer">
+          <span class="card-cat">${item.category}</span>
+          <div class="card-arrow">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+          </div>
+        </div>
+      </div>`;
+    div.addEventListener('click', () => openLightbox(item));
+    grid.appendChild(div);
+  });
+}
+
+function applyFilter(cat) {
+  currentFilter = cat;
+  const filtered = cat === 'ทั้งหมด' ? ALL_ITEMS : ALL_ITEMS.filter(i => i.category === cat);
+
+  // Update featured to first of filtered (or keep original)
+  const featuredItem = filtered.find(i => i.id === featuredId) || filtered[0];
+  if (featuredItem) renderFeatured(featuredItem);
+
+  // Show/hide featured wrap
+  document.getElementById('featured-wrap').style.display = filtered.length > 0 ? '' : 'none';
+
+  renderCards(filtered);
+
+  document.querySelectorAll('.filter-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.cat === cat);
+  });
+}
+
+// Lightbox
+function openLightbox(item) {
+  document.getElementById('lb-tag').textContent = item.tag;
+  document.getElementById('lb-title').textContent = item.title;
+  document.getElementById('lb-subtitle').textContent = item.subtitle;
+  document.getElementById('lb-img').src = item.image;
+  document.getElementById('lb-img').alt = item.title;
+  document.getElementById('lightbox').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox() {
+  document.getElementById('lightbox').classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+
+// Filter buttons
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => applyFilter(btn.dataset.cat));
+});
+
+// Load data — try fetch first (server), fallback to embedded (file://)
+let featuredId = 'oee-master-pro-v2';
+function initData(data) {
+  ALL_ITEMS = data.items || [];
+  featuredId = data.featured_id || ALL_ITEMS[0]?.id;
+  const featItem = ALL_ITEMS.find(i => i.id === featuredId) || ALL_ITEMS[0];
+  if (featItem) renderFeatured(featItem);
+  renderCards(ALL_ITEMS);
+}
+fetch('featured_data.json')
+  .then(r => { if (!r.ok) throw new Error(); return r.json(); })
+  .then(data => initData(data))
+  .catch(() => initData(FEATURED_DATA));
+</script>
+</body>
+</html>

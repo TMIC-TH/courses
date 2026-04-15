@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "title": "หลักสูตรและโครงการแนะนำ",
+    "subtitle": "โซลูชันการฝึกอบรมและเทคโนโลยีระดับมืออาชีพ คัดสรรมาเพื่อองค์กรอุตสาหกรรมยุคใหม่",
+    "contact_phone": "081-9246556",
+    "contact_email": "trademasterinter@gmail.com",
+    "contact_line": "@430awvsz"
+  },
+  "featured_id": "oee-master-pro-v2",
+  "categories": [
+    "ทั้งหมด",
+    "โครงการภาครัฐ",
+    "AI & IoT",
+    "ISO / IATF",
+    "OEE & Maintenance",
+    "Carbon & ESG",
+    "หลักสูตรอบรม"
+  ],
+  "items": [
+    {
+      "id": "oee-master-pro-v1",
+      "title": "OEE-Master Pro",
+      "subtitle": "เพิ่มประสิทธิภาพการผลิตด้วย OEE Real-Time",
+      "tag": "OEE · IoT · ISO 9001 · IATF 16949",
+      "badge": "🏛️ ภาครัฐ 15 กิจการ",
+      "category": "โครงการภาครัฐ",
+      "image": "brochures/OEE_Project_free.jpg",
+      "highlights": [
+        "ระบบวัด OEE แบบ Real-Time อัตโนมัติ",
+        "Dashboard หน้าจอเครื่องจักรและส่วนกลาง",
+        "ฟรี! กล่อง OEE-Master Pro 3 ชุด + Software"
+      ],
+      "free_items": "กล่อง OEE-Master Pro 3 ชุด + ซอฟต์แวร์ + อบรมฟรี",
+      "government_quota": "15 กิจการ",
+      "color_theme": "green"
+    },
+    {
+      "id": "oee-master-pro-v2",
+      "title": "OEE-Master Pro (ISO 9001:2026)",
+      "subtitle": "ยกระดับกิจการสู่ ISO 9001:2026 ด้วย OEE Automation",
+      "tag": "OEE · Real-time Dashboard · ISO 9001:2026",
+      "badge": "🔥 แนะนำ",
+      "category": "OEE & Maintenance",
+      "image": "brochures/OEE_Realtime_automation.jpg",
+      "highlights": [
+        "Real-time Dashboard วิเคราะห์ข้อมูลงาน",
+        "ลดเวลาทำงาน เพิ่มคุณภาพการผลิต",
+        "ฟรี! OEE-Master Pro box 3 ชุด + Software มูลค่า 1 แสนบาท"
+      ],
+      "free_items": "OEE-Master Pro box 3 ชุด + Software + อบรมฟรีมูลค่า 1 แสนบาท",
+      "government_quota": null,
+      "color_theme": "blue"
+    },
+    {
+      "id": "carbon-footprint-platform",
+      "title": "Carbon Footprint Platform",
+      "subtitle": "แพลตฟอร์มบริหารจัดการคาร์บอนแบบอัตโนมัติ",
+      "tag": "ISO 14001 · Carbon · ESG · Real-Time",
+      "badge": "🏛️ ภาครัฐ 10 กิจการ",
+      "category": "Carbon & ESG",
+      "image": "brochures/Carbonfootprint.jpg",
+      "highlights": [
+        "วิเคราะห์ Carbon Footprint SCOPE 1, 2, 3",
+        "คำนวณ CO₂e อัตโนมัติด้วย Emission Factor จาก อบก.",
+        "สนับสนุนเงินทุนสูงสุด 99,000 บาท"
+      ],
+      "free_items": "ซอฟต์แวร์ 1 บัญชี (3 ผู้ใช้) 3 เดือน + ฟรี Edge Device Software",
+      "government_quota": "10 กิจการ",
+      "color_theme": "teal"
+    },
+    {
+      "id": "aiot-platform-v1",
+      "title": "AIoT Platform",
+      "subtitle": "แพลตฟอร์มสร้างแอป AIoT ง่ายๆ ไม่ต้องเขียนโค้ด",
+      "tag": "AI · IoT · ISO 9001 · IATF 16949",
+      "badge": "🏛️ ภาครัฐ 15 กิจการ",
+      "category": "โครงการภาครัฐ",
+      "image": "brochures/PM-PdM_AI.jpg",
+      "highlights": [
+        "สร้างแอปเพียง 4 ขั้นตอน ไม่ต้องเขียนโค้ด",
+        "รองรับ Anomaly Detection, Visual Inspection",
+        "อัปเดตซอฟต์แวร์แบบ OTA (Over-The-Air)"
+      ],
+      "free_items": "คำปรึกษาจากทีมผู้เชี่ยวชาญ + ใช้แพลตฟอร์มจริง + เอกสารรับรอง",
+      "government_quota": "15 กิจการ",
+      "color_theme": "gold"
+    },
+    {
+      "id": "aiot-platform-free",
+      "title": "แจกฟรี! AIoT Platform",
+      "subtitle": "เตรียมเข้าสู่มาตรฐานใหม่ ISO 9001:2026 สร้าง AI+IoT ง่ายๆ",
+      "tag": "AI · IoT · ISO 9001:2026 · ฟรี",
+      "badge": "🆓 ฟรี",
+      "category": "AI & IoT",
+      "image": "brochures/AIoT.jpg",
+      "highlights": [
+        "วิเคราะห์ข้อมูลการผลิตด้วย AI",
+        "บำรุงรักษาเชิงพยากรณ์ด้วย AI",
+        "สร้างโมเดล AI ตรวจคุณภาพด้วย Vision Camera"
+      ],
+      "free_items": "แพลตฟอร์ม AIoT + อัปเดต OTA + คำปรึกษาจากผู้เชี่ยวชาญ",
+      "government_quota": null,
+      "color_theme": "green"
+    },
+    {
+      "id": "visual-inspection-camera",
+      "title": "Visual Inspection Camera System",
+      "subtitle": "ระบบตรวจสอบคุณภาพชิ้นงานด้วยภาพถ่าย AI",
+      "tag": "Machine Vision · AI · ISO 9001 · IATF 16949",
+      "badge": "🏛️ ภาครัฐ 15 กิจการ",
+      "category": "โครงการภาครัฐ",
+      "image": "brochures/Machine_Vision_Inspection.jpg",
+      "highlights": [
+        "ตรวจจับตำหนิ สี ขนาด รอยขีดข่วน 100%",
+        "ใช้ได้กับ CPU, Deep Learning Accelerator, Edge Computing",
+        "ฟรีโปรแกรมตลอดชีพ (1 เครื่อง) + อบรมฟรี"
+      ],
+      "free_items": "AI-Model Support + โปรแกรมตลอดชีพ 1 เครื่อง + อบรมใช้งานฟรี",
+      "government_quota": "15 กิจการ",
+      "color_theme": "orange"
+    },
+    {
+      "id": "energy-efficiency-system",
+      "title": "Energy / Efficiency System",
+      "subtitle": "ระบบวิเคราะห์ข้อมูลและแนะนำการจัดการพลังงาน",
+      "tag": "ISO 50001 · Energy · IoT · Real-Time",
+      "badge": "🏛️ ภาครัฐ 10 กิจการ",
+      "category": "โครงการภาครัฐ",
+      "image": "brochures/IoT_Energy_Saving.jpg",
+      "highlights": [
+        "ตรวจสอบการใช้พลังงานไฟฟ้า Real-time ด้วย IoT",
+        "วิเคราะห์ประสิทธิภาพ Chiller / Air Compressor",
+        "สนับสนุนเงินทุนสูงสุด 99,000 บาท"
+      ],
+      "free_items": "ซอฟต์แวร์ Energy/Efficiency System + อุปกรณ์ CONNECT 1 ชุด + อบรม 1 ครั้ง",
+      "government_quota": "10 กิจการ",
+      "color_theme": "teal"
+    },
+    {
+      "id": "fmea-ai",
+      "title": "AI-Assisted FMEA Performance",
+      "subtitle": "Boost Your FMEA Performance with AI — AIAG & VDA",
+      "tag": "FMEA · IATF 16949 · AI · Automotive",
+      "badge": "⭐ Premium",
+      "category": "ISO / IATF",
+      "image": "brochures/FMEA_AI__AIAG-VDA_.png",
+      "highlights": [
+        "AI-Assisted FMEA Software License 1 ปี",
+        "KPIV-KPOV Data Integration + NCR-based Analysis",
+        "Special Price: THB 120,000 (เฉพาะลูกค้าเก่า ลด 66%)"
+      ],
+      "free_items": "Full FMEA-AI Software License 1 ปี + Training 4 Man-Days",
+      "government_quota": null,
+      "color_theme": "blue"
+    },
+    {
+      "id": "spc-msa-new-edition",
+      "title": "Direction to AIAG VDA SPC & MSA New Edition",
+      "subtitle": "17-18 กุมภาพันธ์ 2569 โรงแรมเอวาน่า บางนา กทม.",
+      "tag": "SPC · MSA · IATF 16949 · AIAG VDA",
+      "badge": "📅 มีวันอบรม",
+      "category": "ISO / IATF",
+      "image": "brochures/SPC_MSA_2026_new.jpg",
+      "highlights": [
+        "AIAG & VDA กำลังอัปเดต SPC/MSA ใหม่ Risk-based",
+        "Workshop: ประยุกต์ใช้จากกรณีศึกษาโรงงานจริง",
+        "ราคา 9,900 บาท/ท่าน (ยังไม่รวม VAT 7%)"
+      ],
+      "free_items": null,
+      "training_date": "17-18 กุมภาพันธ์ 2569",
+      "training_venue": "โรงแรมเอวาน่า บางนา กทม.",
+      "price": "9,900 บาท/ท่าน",
+      "government_quota": null,
+      "color_theme": "dark-blue"
+    },
+    {
+      "id": "iso19011-next-gen-auditor",
+      "title": "ISO 19011:2026 Next-Generation Internal Auditor",
+      "subtitle": "Risk-Based · Digital Evidence · Data-Driven Audit",
+      "tag": "ISO 19011 · Audit · Digital Factory · AI",
+      "badge": "🆕 2026",
+      "category": "ISO / IATF",
+      "image": "brochures/ISO19011_new.jpg",
+      "highlights": [
+        "Real Factory Audit Case — ISO 9001, ISO 14001, IMS",
+        "Audit Simulation Workshop เหมือน Audit จริง",
+        "AI for Auditor: Audit Checklist Template + AI วิเคราะห์ Risk"
+      ],
+      "free_items": null,
+      "government_quota": null,
+      "color_theme": "dark-blue"
+    },
+    {
+      "id": "oee-link-iatf",
+      "title": "OEE Link for IATF 16949",
+      "subtitle": "Digital Transformation ด้วย OEE Link — แจกฟรี! OEE Link Device 1 ชุด",
+      "tag": "OEE · IATF 16949 · ISO 9001:2026 · Digital",
+      "badge": "🎁 ฟรี Device",
+      "category": "OEE & Maintenance",
+      "image": "brochures/OEE_Link.png",
+      "highlights": [
+        "In-House Training 2 วัน เข้าใจ OEE และการคำนวณเชิงลึก",
+        "แจกฟรี! OEE Link Device มูลค่า 12,000 บาท",
+        "รองรับมาตรฐาน ISO/IATF → พร้อมสำหรับ Audit"
+      ],
+      "free_items": "OEE Link Device มูลค่า 12,000 บาท จำนวน 1 ชุด",
+      "government_quota": null,
+      "color_theme": "navy"
+    },
+    {
+      "id": "iso9001-digital-transformation",
+      "title": "การออกแบบกระบวนการผลิตอย่างยั่งยืน ISO/DIS 9001:2025",
+      "subtitle": "ด้วย AI, IoT and ML — ที่แรกในเอเชีย",
+      "tag": "ISO 9001:2026 · AI · IoT · ML · Digital Transformation",
+      "badge": "🌏 ที่แรกในเอเชีย",
+      "category": "ISO / IATF",
+      "image": "brochures/ISO9001_digital_transforamtion.jpg",
+      "highlights": [
+        "ตัวอย่างเอกสารกว่า 20 ชุด: Context/Risk, Leadership, Planning...",
+        "รองรับ CBAM, ESG & Carbon Footprint",
+        "บรรยายโดย อ.ไรอัน ธาตุสุวรรณ (TMIC)"
+      ],
+      "free_items": "เอกสารตัวอย่างกว่า 20 ชุด + คำแนะนำการใช้ AI-IoT, ML",
+      "government_quota": null,
+      "color_theme": "green"
+    },
+    {
+      "id": "iso9001-14001-ai-ready",
+      "title": "เตรียมความพร้อมเข้าสู่เทคโนโลยี AI ใน ISO 9001 & 14001:2026",
+      "subtitle": "โครงการสำหรับโรงงานทุกประเภทกลุ่มอุตสาหกรรมทั่วประเทศไทย",
+      "tag": "ISO 9001 · ISO 14001 · IATF 16949 · AI · Free Project",
+      "badge": "🆓 โครงการฟรี",
+      "category": "ISO / IATF",
+      "image": "brochures/ISO_9001_and_14001_Free_project.jpg",
+      "highlights": [
+        "เหมาะสำหรับโรงงานที่มีหรือกำลังดำเนินระบบ ISO 9001, 14001, IATF 16949",
+        "ทุกพื้นที่ในประเทศไทย ทุกประเภทกลุ่มอุตสาหกรรม",
+        "โรงงานยินยอมแสดงผลลัพธ์เป็นกรณีศึกษา"
+      ],
+      "free_items": "เข้าร่วมโครงการฟรี — ผ่านการประเมินความพร้อมตามแบบสอบถาม",
+      "government_quota": null,
+      "color_theme": "gold"
+    }
+  ]
+}
